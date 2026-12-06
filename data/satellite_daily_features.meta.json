@@ -1,13 +1,13 @@
 {
   "pipeline": "MOIL Reserve Intelligence \u2014 Site Daily Climate & Satellite Exporter",
   "script_version": "1.0.0",
-  "generated_at": "2026-09-23T11:42:39.483501+00:00",
+  "generated_at": "2026-12-06T17:44:45.952133+00:00",
   "start": "2025-01-01",
-  "end": "2026-09-23",
+  "end": "2026-12-06",
   "simulated": false,
   "geometry_source": {
     "balaghat": {
-      "source": "db_polygon",
+      "source": "moil_sites.json@613dac6fca30",
       "db_site_id": 1,
       "bounds_wsen": [
         80.178988,
@@ -16,10 +16,10 @@
         22.016019
       ],
       "area_km2": 810.79,
-      "moil_sites_sha256_12": "efa9739f2326"
+      "moil_sites_sha256_12": "613dac6fca30"
     },
     "nagpur": {
-      "source": "db_polygon",
+      "source": "moil_sites.json@613dac6fca30",
       "db_site_id": 2,
       "bounds_wsen": [
         79.217755,
@@ -28,10 +28,10 @@
         21.465719
       ],
       "area_km2": 142.48,
-      "moil_sites_sha256_12": "efa9739f2326"
+      "moil_sites_sha256_12": "613dac6fca30"
     },
     "bhandara": {
-      "source": "db_polygon",
+      "source": "moil_sites.json@613dac6fca30",
       "db_site_id": 3,
       "bounds_wsen": [
         79.645712,
@@ -40,7 +40,7 @@
         21.595419
       ],
       "area_km2": 193.45,
-      "moil_sites_sha256_12": "efa9739f2326"
+      "moil_sites_sha256_12": "613dac6fca30"
     }
   },
   "products": {
@@ -49,32 +49,32 @@
       "band": "precipitation",
       "scale_m": 5566,
       "units": "mm/day",
-      "latest_valid_date": "2026-09-22",
-      "valid_day_count": 1890
+      "latest_valid_date": "2026-12-05",
+      "valid_day_count": 2112
     },
     "soil_moisture": {
       "dataset_id": "NASA/SMAP/SPL4SMGP/008",
       "band": "sm_surface",
       "scale_m": 9000,
       "units": "m3/m3",
-      "latest_valid_date": "2026-09-19",
-      "valid_day_count": 1881
+      "latest_valid_date": "2026-12-03",
+      "valid_day_count": 2106
     },
     "lst": {
       "dataset_id": "MODIS/061/MOD11A1",
       "band": "LST_Day_1km",
       "scale_m": 1000,
       "units": "deg_c",
-      "latest_valid_date": "2026-09-20",
-      "valid_day_count": 853
+      "latest_valid_date": "2026-12-01",
+      "valid_day_count": 999
     },
     "ndvi": {
       "dataset_id": "COPERNICUS/S2_SR_HARMONIZED",
       "band": "NDVI=(B8-B4)/(B8+B4)",
       "scale_m": 30,
       "units": "unitless [-1, 1]",
-      "latest_valid_date": "2026-09-22",
-      "valid_day_count": 1560,
+      "latest_valid_date": "2026-12-06",
+      "valid_day_count": 1785,
       "composite_days": 10,
       "method": "10-day cloud-masked (SCL) median composite; one reduceRegion(mean) per window, not per image",
       "min_valid_pixel_fraction": 0.1

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-09-23T11:42:39.483501+00:00",
+  "generated_at": "2026-12-06T17:44:45.952133+00:00",
   "simulated": false,
-  "latest_date": "2026-09-22",
+  "latest_date": "2026-12-05",
   "sources": {
     "rainfall": "UCSB-CHG/CHIRPS/DAILY + NASA/GPM_L3/IMERG_V07",
     "soil_moisture": "NASA/SMAP/SPL4SMGP/008",
@@ -11,601 +11,9 @@
   "sites": {
     "balaghat": [
       {
-        "date": "2026-03-27",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.05,
-        "lst_day_c": null,
-        "ndvi": 0.4169,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-28",
-        "rainfall_mm": 0.35,
-        "soil_moisture_m3m3": 0.0494,
-        "lst_day_c": 33.24,
-        "ndvi": 0.4169,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-29",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0471,
-        "lst_day_c": 32.25,
-        "ndvi": 0.4169,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-30",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0685,
-        "lst_day_c": 32.82,
-        "ndvi": 0.4169,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-31",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0896,
-        "lst_day_c": null,
-        "ndvi": 0.4169,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-01",
-        "rainfall_mm": 25.19,
-        "soil_moisture_m3m3": 0.0831,
-        "lst_day_c": 30.38,
-        "ndvi": 0.4169,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-02",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0872,
-        "lst_day_c": null,
-        "ndvi": 0.4169,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-03",
-        "rainfall_mm": 6.56,
-        "soil_moisture_m3m3": 0.0894,
-        "lst_day_c": 31.63,
-        "ndvi": 0.4169,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-04",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.088,
-        "lst_day_c": null,
-        "ndvi": 0.4169,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-05",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0719,
-        "lst_day_c": null,
-        "ndvi": 0.4169,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-06",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0635,
-        "lst_day_c": 31.02,
-        "ndvi": 0.3977,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-07",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0555,
-        "lst_day_c": 33.43,
-        "ndvi": 0.3977,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-08",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0581,
-        "lst_day_c": 29.75,
-        "ndvi": 0.3977,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-09",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0587,
-        "lst_day_c": 31.74,
-        "ndvi": 0.3977,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-10",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0514,
-        "lst_day_c": 33.58,
-        "ndvi": 0.3977,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-11",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0395,
-        "lst_day_c": 31.36,
-        "ndvi": 0.3977,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-12",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0403,
-        "lst_day_c": 35.47,
-        "ndvi": 0.3977,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-13",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0431,
-        "lst_day_c": 34.13,
-        "ndvi": 0.3977,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-14",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0472,
-        "lst_day_c": 35.38,
-        "ndvi": 0.3977,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-15",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0426,
-        "lst_day_c": 35.71,
-        "ndvi": 0.3977,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-16",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0455,
-        "lst_day_c": null,
-        "ndvi": 0.3828,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-17",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0442,
-        "lst_day_c": 36.76,
-        "ndvi": 0.3828,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-18",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0427,
-        "lst_day_c": null,
-        "ndvi": 0.3828,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-19",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.044,
-        "lst_day_c": 36.04,
-        "ndvi": 0.3828,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-20",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0449,
-        "lst_day_c": 34.08,
-        "ndvi": 0.3828,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-21",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0459,
-        "lst_day_c": null,
-        "ndvi": 0.3828,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-22",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0422,
-        "lst_day_c": 36.8,
-        "ndvi": 0.3828,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-23",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0446,
-        "lst_day_c": 33.48,
-        "ndvi": 0.3828,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-24",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0447,
-        "lst_day_c": 36.61,
-        "ndvi": 0.3828,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-25",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0423,
-        "lst_day_c": 39.04,
-        "ndvi": 0.3828,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-26",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0393,
-        "lst_day_c": 32.88,
-        "ndvi": 0.3918,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-27",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0396,
-        "lst_day_c": 35.18,
-        "ndvi": 0.3918,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-28",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0448,
-        "lst_day_c": 35.07,
-        "ndvi": 0.3918,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-29",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0457,
-        "lst_day_c": null,
-        "ndvi": 0.3918,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-30",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0444,
-        "lst_day_c": 32.42,
-        "ndvi": 0.3918,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-01",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0598,
-        "lst_day_c": null,
-        "ndvi": 0.3918,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-02",
-        "rainfall_mm": 0.49,
-        "soil_moisture_m3m3": 0.0701,
-        "lst_day_c": 35.92,
-        "ndvi": 0.3918,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-03",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0824,
-        "lst_day_c": 31.8,
-        "ndvi": 0.3918,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-04",
-        "rainfall_mm": 0.01,
-        "soil_moisture_m3m3": 0.0623,
-        "lst_day_c": 31.82,
-        "ndvi": 0.3918,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-05",
-        "rainfall_mm": 0.91,
-        "soil_moisture_m3m3": 0.071,
-        "lst_day_c": 32.49,
-        "ndvi": 0.3918,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-06",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1041,
-        "lst_day_c": null,
-        "ndvi": 0.4384,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-07",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0952,
-        "lst_day_c": 33.63,
-        "ndvi": 0.4384,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-08",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0654,
-        "lst_day_c": 33.76,
-        "ndvi": 0.4384,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-09",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.074,
-        "lst_day_c": null,
-        "ndvi": 0.4384,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-10",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0653,
-        "lst_day_c": 32.65,
-        "ndvi": 0.4384,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-11",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0547,
-        "lst_day_c": null,
-        "ndvi": 0.4384,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-12",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0485,
-        "lst_day_c": 35.62,
-        "ndvi": 0.4384,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-13",
-        "rainfall_mm": 0.18,
-        "soil_moisture_m3m3": 0.0607,
-        "lst_day_c": 31.42,
-        "ndvi": 0.4384,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-14",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0917,
-        "lst_day_c": 30.49,
-        "ndvi": 0.4384,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-15",
-        "rainfall_mm": 1.43,
-        "soil_moisture_m3m3": 0.0958,
-        "lst_day_c": 29.22,
-        "ndvi": 0.4384,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-16",
-        "rainfall_mm": 4.1,
-        "soil_moisture_m3m3": 0.0978,
-        "lst_day_c": null,
-        "ndvi": 0.478,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-17",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0834,
-        "lst_day_c": 28.43,
-        "ndvi": 0.478,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-18",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0616,
-        "lst_day_c": 31.39,
-        "ndvi": 0.478,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-19",
-        "rainfall_mm": 0.27,
-        "soil_moisture_m3m3": 0.0511,
-        "lst_day_c": 30.13,
-        "ndvi": 0.478,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-20",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.043,
-        "lst_day_c": 34.28,
-        "ndvi": 0.478,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-21",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0388,
-        "lst_day_c": null,
-        "ndvi": 0.478,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-22",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0366,
-        "lst_day_c": 34.21,
-        "ndvi": 0.478,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-23",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0344,
-        "lst_day_c": 35.96,
-        "ndvi": 0.478,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-24",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0385,
-        "lst_day_c": null,
-        "ndvi": 0.478,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-25",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0392,
-        "lst_day_c": 36.7,
-        "ndvi": 0.478,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-26",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.039,
-        "lst_day_c": null,
-        "ndvi": 0.4943,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-27",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0342,
-        "lst_day_c": 36.25,
-        "ndvi": 0.4943,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-28",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.036,
-        "lst_day_c": 34.99,
-        "ndvi": 0.4943,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-29",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.054,
-        "lst_day_c": 31.4,
-        "ndvi": 0.4943,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-30",
-        "rainfall_mm": 20.04,
-        "soil_moisture_m3m3": 0.1005,
-        "lst_day_c": 32.96,
-        "ndvi": 0.4943,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-31",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1183,
-        "lst_day_c": null,
-        "ndvi": 0.4943,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-01",
-        "rainfall_mm": 0.72,
-        "soil_moisture_m3m3": 0.0864,
-        "lst_day_c": 33.18,
-        "ndvi": 0.4943,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-02",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0695,
-        "lst_day_c": null,
-        "ndvi": 0.4943,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-03",
-        "rainfall_mm": 2.18,
-        "soil_moisture_m3m3": 0.0505,
-        "lst_day_c": 31.52,
-        "ndvi": 0.4943,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-04",
-        "rainfall_mm": 2.38,
-        "soil_moisture_m3m3": 0.0436,
-        "lst_day_c": 32.12,
-        "ndvi": 0.4943,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-05",
-        "rainfall_mm": 9.66,
-        "soil_moisture_m3m3": 0.0493,
-        "lst_day_c": null,
-        "ndvi": 0.5073,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-06",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0532,
-        "lst_day_c": 33.03,
-        "ndvi": 0.5073,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-07",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0503,
-        "lst_day_c": 31.69,
-        "ndvi": 0.5073,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-08",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0507,
-        "lst_day_c": null,
-        "ndvi": 0.5073,
-        "ndvi_age_days": 0
-      },
-      {
         "date": "2026-06-09",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1019,
+        "soil_moisture_m3m3": 0.0924,
         "lst_day_c": 28.33,
         "ndvi": 0.5073,
         "ndvi_age_days": 0
@@ -613,7 +21,7 @@
       {
         "date": "2026-06-10",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1012,
+        "soil_moisture_m3m3": 0.0877,
         "lst_day_c": null,
         "ndvi": 0.5073,
         "ndvi_age_days": 0
@@ -621,7 +29,7 @@
       {
         "date": "2026-06-11",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0908,
+        "soil_moisture_m3m3": 0.0796,
         "lst_day_c": 32.25,
         "ndvi": 0.5073,
         "ndvi_age_days": 0
@@ -629,7 +37,7 @@
       {
         "date": "2026-06-12",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0657,
+        "soil_moisture_m3m3": 0.0876,
         "lst_day_c": 30.09,
         "ndvi": 0.5073,
         "ndvi_age_days": 0
@@ -637,7 +45,7 @@
       {
         "date": "2026-06-13",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0539,
+        "soil_moisture_m3m3": 0.093,
         "lst_day_c": null,
         "ndvi": 0.5073,
         "ndvi_age_days": 0
@@ -645,7 +53,7 @@
       {
         "date": "2026-06-14",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0479,
+        "soil_moisture_m3m3": 0.0631,
         "lst_day_c": null,
         "ndvi": 0.5073,
         "ndvi_age_days": 0
@@ -653,7 +61,7 @@
       {
         "date": "2026-06-15",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.054,
+        "soil_moisture_m3m3": 0.074,
         "lst_day_c": null,
         "ndvi": 0.5139,
         "ndvi_age_days": 0
@@ -661,7 +69,7 @@
       {
         "date": "2026-06-16",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.051,
+        "soil_moisture_m3m3": 0.0851,
         "lst_day_c": 33.52,
         "ndvi": 0.5139,
         "ndvi_age_days": 0
@@ -669,7 +77,7 @@
       {
         "date": "2026-06-17",
         "rainfall_mm": 2.17,
-        "soil_moisture_m3m3": 0.078,
+        "soil_moisture_m3m3": 0.0665,
         "lst_day_c": 32.84,
         "ndvi": 0.5139,
         "ndvi_age_days": 0
@@ -677,7 +85,7 @@
       {
         "date": "2026-06-18",
         "rainfall_mm": 0.69,
-        "soil_moisture_m3m3": 0.0813,
+        "soil_moisture_m3m3": 0.077,
         "lst_day_c": null,
         "ndvi": 0.5139,
         "ndvi_age_days": 0
@@ -685,7 +93,7 @@
       {
         "date": "2026-06-19",
         "rainfall_mm": 13.36,
-        "soil_moisture_m3m3": 0.0566,
+        "soil_moisture_m3m3": 0.0441,
         "lst_day_c": null,
         "ndvi": 0.5139,
         "ndvi_age_days": 0
@@ -693,7 +101,7 @@
       {
         "date": "2026-06-20",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.048,
+        "soil_moisture_m3m3": 0.0449,
         "lst_day_c": null,
         "ndvi": 0.5139,
         "ndvi_age_days": 0
@@ -701,7 +109,7 @@
       {
         "date": "2026-06-21",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0494,
+        "soil_moisture_m3m3": 0.0585,
         "lst_day_c": 33.53,
         "ndvi": 0.5139,
         "ndvi_age_days": 0
@@ -709,7 +117,7 @@
       {
         "date": "2026-06-22",
         "rainfall_mm": 6.79,
-        "soil_moisture_m3m3": 0.0894,
+        "soil_moisture_m3m3": 0.0715,
         "lst_day_c": 30.51,
         "ndvi": 0.5139,
         "ndvi_age_days": 0
@@ -717,7 +125,7 @@
       {
         "date": "2026-06-23",
         "rainfall_mm": 7.8,
-        "soil_moisture_m3m3": 0.1512,
+        "soil_moisture_m3m3": 0.1338,
         "lst_day_c": null,
         "ndvi": 0.5139,
         "ndvi_age_days": 0
@@ -725,7 +133,7 @@
       {
         "date": "2026-06-24",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1427,
+        "soil_moisture_m3m3": 0.1764,
         "lst_day_c": 29.32,
         "ndvi": 0.5139,
         "ndvi_age_days": 0
@@ -733,7 +141,7 @@
       {
         "date": "2026-06-25",
         "rainfall_mm": 26.19,
-        "soil_moisture_m3m3": 0.1351,
+        "soil_moisture_m3m3": 0.1382,
         "lst_day_c": null,
         "ndvi": 0.4882,
         "ndvi_age_days": 0
@@ -741,7 +149,7 @@
       {
         "date": "2026-06-26",
         "rainfall_mm": 12.82,
-        "soil_moisture_m3m3": 0.1877,
+        "soil_moisture_m3m3": 0.1589,
         "lst_day_c": 29.36,
         "ndvi": 0.4882,
         "ndvi_age_days": 0
@@ -749,7 +157,7 @@
       {
         "date": "2026-06-27",
         "rainfall_mm": 16.06,
-        "soil_moisture_m3m3": 0.1882,
+        "soil_moisture_m3m3": 0.1681,
         "lst_day_c": 27.8,
         "ndvi": 0.4882,
         "ndvi_age_days": 0
@@ -757,7 +165,7 @@
       {
         "date": "2026-06-28",
         "rainfall_mm": 9.5,
-        "soil_moisture_m3m3": 0.1688,
+        "soil_moisture_m3m3": 0.1751,
         "lst_day_c": null,
         "ndvi": 0.4882,
         "ndvi_age_days": 0
@@ -765,7 +173,7 @@
       {
         "date": "2026-06-29",
         "rainfall_mm": 26.55,
-        "soil_moisture_m3m3": 0.1824,
+        "soil_moisture_m3m3": 0.1657,
         "lst_day_c": null,
         "ndvi": 0.4882,
         "ndvi_age_days": 0
@@ -773,7 +181,7 @@
       {
         "date": "2026-06-30",
         "rainfall_mm": 11.84,
-        "soil_moisture_m3m3": 0.2019,
+        "soil_moisture_m3m3": 0.1698,
         "lst_day_c": null,
         "ndvi": 0.4882,
         "ndvi_age_days": 0
@@ -781,7 +189,7 @@
       {
         "date": "2026-07-01",
         "rainfall_mm": 13.25,
-        "soil_moisture_m3m3": 0.2394,
+        "soil_moisture_m3m3": 0.2023,
         "lst_day_c": null,
         "ndvi": 0.4882,
         "ndvi_age_days": 0
@@ -789,7 +197,7 @@
       {
         "date": "2026-07-02",
         "rainfall_mm": 21.16,
-        "soil_moisture_m3m3": 0.2497,
+        "soil_moisture_m3m3": 0.2272,
         "lst_day_c": null,
         "ndvi": 0.4882,
         "ndvi_age_days": 0
@@ -797,7 +205,7 @@
       {
         "date": "2026-07-03",
         "rainfall_mm": 17.5,
-        "soil_moisture_m3m3": 0.3029,
+        "soil_moisture_m3m3": 0.3132,
         "lst_day_c": null,
         "ndvi": 0.4882,
         "ndvi_age_days": 0
@@ -805,7 +213,7 @@
       {
         "date": "2026-07-04",
         "rainfall_mm": 17.97,
-        "soil_moisture_m3m3": 0.2877,
+        "soil_moisture_m3m3": 0.2837,
         "lst_day_c": null,
         "ndvi": 0.4882,
         "ndvi_age_days": 0
@@ -813,7 +221,7 @@
       {
         "date": "2026-07-05",
         "rainfall_mm": 22.1,
-        "soil_moisture_m3m3": 0.3126,
+        "soil_moisture_m3m3": 0.2857,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -821,7 +229,7 @@
       {
         "date": "2026-07-06",
         "rainfall_mm": 64.14,
-        "soil_moisture_m3m3": 0.3206,
+        "soil_moisture_m3m3": 0.2893,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -829,7 +237,7 @@
       {
         "date": "2026-07-07",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3147,
+        "soil_moisture_m3m3": 0.3001,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -837,7 +245,7 @@
       {
         "date": "2026-07-08",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2888,
+        "soil_moisture_m3m3": 0.2961,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -845,7 +253,7 @@
       {
         "date": "2026-07-09",
         "rainfall_mm": 7.95,
-        "soil_moisture_m3m3": 0.3016,
+        "soil_moisture_m3m3": 0.2994,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -853,7 +261,7 @@
       {
         "date": "2026-07-10",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2948,
+        "soil_moisture_m3m3": 0.2838,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -861,7 +269,7 @@
       {
         "date": "2026-07-11",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2683,
+        "soil_moisture_m3m3": 0.2686,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -869,7 +277,7 @@
       {
         "date": "2026-07-12",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2538,
+        "soil_moisture_m3m3": 0.2449,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -877,7 +285,7 @@
       {
         "date": "2026-07-13",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.243,
+        "soil_moisture_m3m3": 0.2347,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -885,7 +293,7 @@
       {
         "date": "2026-07-14",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2216,
+        "soil_moisture_m3m3": 0.2241,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -893,7 +301,7 @@
       {
         "date": "2026-07-15",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2397,
+        "soil_moisture_m3m3": 0.2155,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -901,7 +309,7 @@
       {
         "date": "2026-07-16",
         "rainfall_mm": 20.79,
-        "soil_moisture_m3m3": 0.2837,
+        "soil_moisture_m3m3": 0.2391,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -909,7 +317,7 @@
       {
         "date": "2026-07-17",
         "rainfall_mm": 26.41,
-        "soil_moisture_m3m3": 0.3293,
+        "soil_moisture_m3m3": 0.2885,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -917,7 +325,7 @@
       {
         "date": "2026-07-18",
         "rainfall_mm": 12.41,
-        "soil_moisture_m3m3": 0.3331,
+        "soil_moisture_m3m3": 0.2936,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -925,7 +333,7 @@
       {
         "date": "2026-07-19",
         "rainfall_mm": 11.52,
-        "soil_moisture_m3m3": 0.3305,
+        "soil_moisture_m3m3": 0.2998,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -933,7 +341,7 @@
       {
         "date": "2026-07-20",
         "rainfall_mm": 30.3,
-        "soil_moisture_m3m3": 0.344,
+        "soil_moisture_m3m3": 0.3267,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -941,7 +349,7 @@
       {
         "date": "2026-07-21",
         "rainfall_mm": 65.11,
-        "soil_moisture_m3m3": 0.3592,
+        "soil_moisture_m3m3": 0.3435,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -949,7 +357,7 @@
       {
         "date": "2026-07-22",
         "rainfall_mm": 0.23,
-        "soil_moisture_m3m3": 0.3527,
+        "soil_moisture_m3m3": 0.3529,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -957,7 +365,7 @@
       {
         "date": "2026-07-23",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3453,
+        "soil_moisture_m3m3": 0.3441,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -965,7 +373,7 @@
       {
         "date": "2026-07-24",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3263,
+        "soil_moisture_m3m3": 0.3331,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -973,7 +381,7 @@
       {
         "date": "2026-07-25",
         "rainfall_mm": 1.75,
-        "soil_moisture_m3m3": 0.3206,
+        "soil_moisture_m3m3": 0.3164,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -981,7 +389,7 @@
       {
         "date": "2026-07-26",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3231,
+        "soil_moisture_m3m3": 0.3207,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -989,7 +397,7 @@
       {
         "date": "2026-07-27",
         "rainfall_mm": 57.78,
-        "soil_moisture_m3m3": 0.3457,
+        "soil_moisture_m3m3": 0.324,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -997,7 +405,7 @@
       {
         "date": "2026-07-28",
         "rainfall_mm": 47.06,
-        "soil_moisture_m3m3": 0.3668,
+        "soil_moisture_m3m3": 0.3432,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1005,7 +413,7 @@
       {
         "date": "2026-07-29",
         "rainfall_mm": 17.6,
-        "soil_moisture_m3m3": 0.3652,
+        "soil_moisture_m3m3": 0.3493,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1013,7 +421,7 @@
       {
         "date": "2026-07-30",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3527,
+        "soil_moisture_m3m3": 0.3449,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1021,7 +429,7 @@
       {
         "date": "2026-07-31",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3447,
+        "soil_moisture_m3m3": 0.3438,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1029,7 +437,7 @@
       {
         "date": "2026-08-01",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3407,
+        "soil_moisture_m3m3": 0.3287,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1037,7 +445,7 @@
       {
         "date": "2026-08-02",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3359,
+        "soil_moisture_m3m3": 0.3248,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1045,7 +453,7 @@
       {
         "date": "2026-08-03",
         "rainfall_mm": 10.23,
-        "soil_moisture_m3m3": 0.3415,
+        "soil_moisture_m3m3": 0.3241,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1053,7 +461,7 @@
       {
         "date": "2026-08-04",
         "rainfall_mm": 17.65,
-        "soil_moisture_m3m3": 0.3532,
+        "soil_moisture_m3m3": 0.3331,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1061,7 +469,7 @@
       {
         "date": "2026-08-05",
         "rainfall_mm": 7.2,
-        "soil_moisture_m3m3": 0.3593,
+        "soil_moisture_m3m3": 0.3347,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1069,7 +477,7 @@
       {
         "date": "2026-08-06",
         "rainfall_mm": 6.77,
-        "soil_moisture_m3m3": 0.3561,
+        "soil_moisture_m3m3": 0.3349,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1077,7 +485,7 @@
       {
         "date": "2026-08-07",
         "rainfall_mm": 4.85,
-        "soil_moisture_m3m3": 0.3589,
+        "soil_moisture_m3m3": 0.3449,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1085,7 +493,7 @@
       {
         "date": "2026-08-08",
         "rainfall_mm": 33.75,
-        "soil_moisture_m3m3": 0.3785,
+        "soil_moisture_m3m3": 0.3577,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1093,7 +501,7 @@
       {
         "date": "2026-08-09",
         "rainfall_mm": 23.65,
-        "soil_moisture_m3m3": 0.3703,
+        "soil_moisture_m3m3": 0.3578,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1101,7 +509,7 @@
       {
         "date": "2026-08-10",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3681,
+        "soil_moisture_m3m3": 0.3592,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1109,7 +517,7 @@
       {
         "date": "2026-08-11",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3637,
+        "soil_moisture_m3m3": 0.3453,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1117,7 +525,7 @@
       {
         "date": "2026-08-12",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3628,
+        "soil_moisture_m3m3": 0.3506,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1125,7 +533,7 @@
       {
         "date": "2026-08-13",
         "rainfall_mm": 19.58,
-        "soil_moisture_m3m3": 0.3615,
+        "soil_moisture_m3m3": 0.3566,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1133,7 +541,7 @@
       {
         "date": "2026-08-14",
         "rainfall_mm": 23.56,
-        "soil_moisture_m3m3": 0.3731,
+        "soil_moisture_m3m3": 0.3659,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1141,7 +549,7 @@
       {
         "date": "2026-08-15",
         "rainfall_mm": 16.41,
-        "soil_moisture_m3m3": 0.3801,
+        "soil_moisture_m3m3": 0.3629,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1149,7 +557,7 @@
       {
         "date": "2026-08-16",
         "rainfall_mm": 20.5,
-        "soil_moisture_m3m3": 0.3795,
+        "soil_moisture_m3m3": 0.3589,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1157,7 +565,7 @@
       {
         "date": "2026-08-17",
         "rainfall_mm": 20.6,
-        "soil_moisture_m3m3": 0.3823,
+        "soil_moisture_m3m3": 0.3582,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1165,7 +573,7 @@
       {
         "date": "2026-08-18",
         "rainfall_mm": 10.23,
-        "soil_moisture_m3m3": 0.3849,
+        "soil_moisture_m3m3": 0.3622,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1173,7 +581,7 @@
       {
         "date": "2026-08-19",
         "rainfall_mm": 29.11,
-        "soil_moisture_m3m3": 0.3918,
+        "soil_moisture_m3m3": 0.3664,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1181,7 +589,7 @@
       {
         "date": "2026-08-20",
         "rainfall_mm": 16.89,
-        "soil_moisture_m3m3": 0.388,
+        "soil_moisture_m3m3": 0.3623,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1189,7 +597,7 @@
       {
         "date": "2026-08-21",
         "rainfall_mm": 14.23,
-        "soil_moisture_m3m3": 0.3934,
+        "soil_moisture_m3m3": 0.3689,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1197,7 +605,7 @@
       {
         "date": "2026-08-22",
         "rainfall_mm": 40.37,
-        "soil_moisture_m3m3": 0.3952,
+        "soil_moisture_m3m3": 0.3714,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1205,7 +613,7 @@
       {
         "date": "2026-08-23",
         "rainfall_mm": 14.0,
-        "soil_moisture_m3m3": 0.3926,
+        "soil_moisture_m3m3": 0.3662,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1213,7 +621,7 @@
       {
         "date": "2026-08-24",
         "rainfall_mm": 35.17,
-        "soil_moisture_m3m3": 0.3944,
+        "soil_moisture_m3m3": 0.3665,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1221,7 +629,7 @@
       {
         "date": "2026-08-25",
         "rainfall_mm": 8.74,
-        "soil_moisture_m3m3": 0.3936,
+        "soil_moisture_m3m3": 0.3688,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1229,7 +637,7 @@
       {
         "date": "2026-08-26",
         "rainfall_mm": 11.13,
-        "soil_moisture_m3m3": 0.3897,
+        "soil_moisture_m3m3": 0.3686,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1237,7 +645,7 @@
       {
         "date": "2026-08-27",
         "rainfall_mm": 0.2,
-        "soil_moisture_m3m3": 0.3849,
+        "soil_moisture_m3m3": 0.3676,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1245,7 +653,7 @@
       {
         "date": "2026-08-28",
         "rainfall_mm": 2.75,
-        "soil_moisture_m3m3": 0.3779,
+        "soil_moisture_m3m3": 0.3686,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1253,7 +661,7 @@
       {
         "date": "2026-08-29",
         "rainfall_mm": 16.51,
-        "soil_moisture_m3m3": 0.382,
+        "soil_moisture_m3m3": 0.3868,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1261,7 +669,7 @@
       {
         "date": "2026-08-30",
         "rainfall_mm": 14.48,
-        "soil_moisture_m3m3": 0.3853,
+        "soil_moisture_m3m3": 0.3927,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -1269,785 +677,785 @@
       {
         "date": "2026-08-31",
         "rainfall_mm": 1.18,
-        "soil_moisture_m3m3": 0.378,
+        "soil_moisture_m3m3": 0.3814,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
       },
       {
         "date": "2026-09-01",
-        "rainfall_mm": 6.18,
-        "soil_moisture_m3m3": 0.3827,
+        "rainfall_mm": 4.46,
+        "soil_moisture_m3m3": 0.3739,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
       },
       {
         "date": "2026-09-02",
-        "rainfall_mm": 63.91,
-        "soil_moisture_m3m3": 0.4009,
+        "rainfall_mm": 20.99,
+        "soil_moisture_m3m3": 0.3864,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
       },
       {
         "date": "2026-09-03",
-        "rainfall_mm": 22.34,
-        "soil_moisture_m3m3": 0.3946,
+        "rainfall_mm": 14.32,
+        "soil_moisture_m3m3": 0.3872,
         "lst_day_c": null,
         "ndvi": 0.6026,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-04",
-        "rainfall_mm": 1.17,
-        "soil_moisture_m3m3": 0.3912,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3898,
         "lst_day_c": null,
         "ndvi": 0.6026,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-05",
-        "rainfall_mm": 1.8,
-        "soil_moisture_m3m3": 0.3861,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3873,
         "lst_day_c": null,
         "ndvi": 0.6026,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-06",
-        "rainfall_mm": 2.89,
-        "soil_moisture_m3m3": 0.3822,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.383,
         "lst_day_c": null,
         "ndvi": 0.6026,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-07",
-        "rainfall_mm": 2.19,
-        "soil_moisture_m3m3": 0.3768,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3785,
         "lst_day_c": null,
         "ndvi": 0.6026,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-08",
-        "rainfall_mm": 2.32,
-        "soil_moisture_m3m3": 0.3741,
-        "lst_day_c": null,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3713,
+        "lst_day_c": 23.96,
         "ndvi": 0.6026,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-09",
-        "rainfall_mm": 3.59,
-        "soil_moisture_m3m3": 0.3702,
+        "rainfall_mm": 1.37,
+        "soil_moisture_m3m3": 0.3637,
         "lst_day_c": null,
         "ndvi": 0.6026,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-10",
-        "rainfall_mm": 6.84,
-        "soil_moisture_m3m3": 0.3693,
+        "rainfall_mm": 21.26,
+        "soil_moisture_m3m3": 0.3585,
         "lst_day_c": null,
         "ndvi": 0.6026,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-11",
-        "rainfall_mm": 14.04,
-        "soil_moisture_m3m3": 0.3813,
+        "rainfall_mm": 9.98,
+        "soil_moisture_m3m3": 0.3703,
         "lst_day_c": null,
         "ndvi": 0.6026,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-12",
-        "rainfall_mm": 11.98,
-        "soil_moisture_m3m3": 0.3818,
+        "rainfall_mm": 11.08,
+        "soil_moisture_m3m3": 0.3782,
         "lst_day_c": null,
         "ndvi": 0.6026,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-13",
-        "rainfall_mm": 4.82,
-        "soil_moisture_m3m3": 0.3773,
+        "rainfall_mm": 5.52,
+        "soil_moisture_m3m3": 0.379,
         "lst_day_c": null,
         "ndvi": 0.6711,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-14",
-        "rainfall_mm": 0.12,
-        "soil_moisture_m3m3": 0.3648,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3724,
         "lst_day_c": null,
         "ndvi": 0.6711,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-15",
-        "rainfall_mm": 0.41,
-        "soil_moisture_m3m3": 0.3579,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3629,
         "lst_day_c": null,
         "ndvi": 0.6711,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-16",
-        "rainfall_mm": 5.95,
-        "soil_moisture_m3m3": 0.3568,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3595,
         "lst_day_c": null,
         "ndvi": 0.6711,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-17",
-        "rainfall_mm": 3.39,
-        "soil_moisture_m3m3": 0.3575,
-        "lst_day_c": null,
+        "rainfall_mm": 5.31,
+        "soil_moisture_m3m3": 0.3596,
+        "lst_day_c": 26.47,
         "ndvi": 0.6711,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-18",
-        "rainfall_mm": 3.04,
-        "soil_moisture_m3m3": 0.3601,
+        "rainfall_mm": 6.2,
+        "soil_moisture_m3m3": 0.3639,
         "lst_day_c": 24.14,
         "ndvi": 0.6711,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-19",
-        "rainfall_mm": 10.18,
-        "soil_moisture_m3m3": 0.3647,
+        "rainfall_mm": 3.59,
+        "soil_moisture_m3m3": 0.3631,
         "lst_day_c": 27.4,
         "ndvi": 0.6711,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-20",
-        "rainfall_mm": 6.53,
-        "soil_moisture_m3m3": null,
+        "rainfall_mm": 13.68,
+        "soil_moisture_m3m3": 0.3595,
         "lst_day_c": 25.05,
         "ndvi": 0.6711,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-21",
-        "rainfall_mm": 10.34,
-        "soil_moisture_m3m3": null,
+        "rainfall_mm": 11.13,
+        "soil_moisture_m3m3": 0.3552,
         "lst_day_c": null,
         "ndvi": 0.6711,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-22",
+        "rainfall_mm": 32.24,
+        "soil_moisture_m3m3": 0.3522,
+        "lst_day_c": 25.25,
+        "ndvi": 0.6711,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-23",
+        "rainfall_mm": 24.38,
+        "soil_moisture_m3m3": 0.3575,
+        "lst_day_c": 27.28,
+        "ndvi": 0.7407,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-24",
+        "rainfall_mm": 28.89,
+        "soil_moisture_m3m3": 0.3569,
+        "lst_day_c": null,
+        "ndvi": 0.7407,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-25",
+        "rainfall_mm": 78.34,
+        "soil_moisture_m3m3": 0.3646,
+        "lst_day_c": null,
+        "ndvi": 0.7407,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-26",
+        "rainfall_mm": 23.37,
+        "soil_moisture_m3m3": 0.3567,
+        "lst_day_c": null,
+        "ndvi": 0.7407,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-27",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3487,
+        "lst_day_c": 23.8,
+        "ndvi": 0.7407,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-28",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.341,
+        "lst_day_c": 24.72,
+        "ndvi": 0.7407,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-29",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3293,
+        "lst_day_c": 25.4,
+        "ndvi": 0.7407,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-30",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.321,
+        "lst_day_c": 25.55,
+        "ndvi": 0.7407,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-01",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3077,
+        "lst_day_c": null,
+        "ndvi": 0.7407,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-02",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2993,
+        "lst_day_c": 26.72,
+        "ndvi": 0.7407,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-03",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2938,
+        "lst_day_c": 25.27,
+        "ndvi": 0.7463,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-04",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2847,
+        "lst_day_c": 26.04,
+        "ndvi": 0.7463,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-05",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2823,
+        "lst_day_c": 25.36,
+        "ndvi": 0.7463,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-06",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2909,
+        "lst_day_c": null,
+        "ndvi": 0.7463,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-07",
+        "rainfall_mm": 1.1,
+        "soil_moisture_m3m3": 0.2929,
+        "lst_day_c": 24.4,
+        "ndvi": 0.7463,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-08",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2795,
+        "lst_day_c": 25.44,
+        "ndvi": 0.7463,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-09",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2507,
+        "lst_day_c": 26.89,
+        "ndvi": 0.7463,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-10",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2465,
+        "lst_day_c": 27.1,
+        "ndvi": 0.7463,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-11",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2431,
+        "lst_day_c": null,
+        "ndvi": 0.7463,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-12",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2287,
+        "lst_day_c": 26.36,
+        "ndvi": 0.7463,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-13",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2319,
+        "lst_day_c": 25.81,
+        "ndvi": 0.7044,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-14",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2339,
+        "lst_day_c": 25.18,
+        "ndvi": 0.7044,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-15",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2297,
+        "lst_day_c": 25.67,
+        "ndvi": 0.7044,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-16",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2306,
+        "lst_day_c": null,
+        "ndvi": 0.7044,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-17",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2235,
+        "lst_day_c": 23.27,
+        "ndvi": 0.7044,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-18",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2261,
+        "lst_day_c": 23.93,
+        "ndvi": 0.7044,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-19",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2239,
+        "lst_day_c": null,
+        "ndvi": 0.7044,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-20",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2124,
+        "lst_day_c": 25.21,
+        "ndvi": 0.7044,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-21",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2104,
+        "lst_day_c": null,
+        "ndvi": 0.7044,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-22",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2059,
+        "lst_day_c": 24.61,
+        "ndvi": 0.7044,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-23",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1942,
+        "lst_day_c": null,
+        "ndvi": 0.7285,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-24",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.189,
+        "lst_day_c": 24.54,
+        "ndvi": 0.7285,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-25",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1882,
+        "lst_day_c": 23.96,
+        "ndvi": 0.7285,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-26",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1839,
+        "lst_day_c": null,
+        "ndvi": 0.7285,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-27",
+        "rainfall_mm": 0.73,
+        "soil_moisture_m3m3": 0.1783,
+        "lst_day_c": 19.77,
+        "ndvi": 0.7285,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-28",
+        "rainfall_mm": 1.16,
+        "soil_moisture_m3m3": 0.1812,
+        "lst_day_c": null,
+        "ndvi": 0.7285,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-29",
+        "rainfall_mm": 0.36,
+        "soil_moisture_m3m3": 0.2004,
+        "lst_day_c": null,
+        "ndvi": 0.7285,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-30",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2093,
+        "lst_day_c": null,
+        "ndvi": 0.7285,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-31",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2019,
+        "lst_day_c": null,
+        "ndvi": 0.7285,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-01",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1961,
+        "lst_day_c": 23.39,
+        "ndvi": 0.7285,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-02",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1848,
+        "lst_day_c": 24.07,
+        "ndvi": 0.6446,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-03",
+        "rainfall_mm": 0.1,
+        "soil_moisture_m3m3": 0.1766,
+        "lst_day_c": null,
+        "ndvi": 0.6446,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-04",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.173,
+        "lst_day_c": null,
+        "ndvi": 0.6446,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-05",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1545,
+        "lst_day_c": null,
+        "ndvi": 0.6446,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-06",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1538,
+        "lst_day_c": 22.68,
+        "ndvi": 0.6446,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-07",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1517,
+        "lst_day_c": 23.61,
+        "ndvi": 0.6446,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-08",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1518,
+        "lst_day_c": null,
+        "ndvi": 0.6446,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-09",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1478,
+        "lst_day_c": 22.6,
+        "ndvi": 0.6446,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-10",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1503,
+        "lst_day_c": 23.21,
+        "ndvi": 0.6446,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-11",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.147,
+        "lst_day_c": 21.44,
+        "ndvi": 0.6446,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-12",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.146,
+        "lst_day_c": 22.59,
+        "ndvi": 0.6768,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-13",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1488,
+        "lst_day_c": null,
+        "ndvi": 0.6768,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-14",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1427,
+        "lst_day_c": 22.46,
+        "ndvi": 0.6768,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-15",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1379,
+        "lst_day_c": 23.03,
+        "ndvi": 0.6768,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-16",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1364,
+        "lst_day_c": null,
+        "ndvi": 0.6768,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-17",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1316,
+        "lst_day_c": 22.37,
+        "ndvi": 0.6768,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-18",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1308,
+        "lst_day_c": null,
+        "ndvi": 0.6768,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-19",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1252,
+        "lst_day_c": 19.27,
+        "ndvi": 0.6768,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-20",
+        "rainfall_mm": 0.11,
+        "soil_moisture_m3m3": 0.1542,
+        "lst_day_c": null,
+        "ndvi": 0.6768,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-21",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2046,
+        "lst_day_c": null,
+        "ndvi": 0.6768,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-22",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.201,
+        "lst_day_c": null,
+        "ndvi": 0.6732,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-23",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1899,
+        "lst_day_c": null,
+        "ndvi": 0.6732,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-24",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1728,
+        "lst_day_c": 21.39,
+        "ndvi": 0.6732,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-25",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1591,
+        "lst_day_c": 21.62,
+        "ndvi": 0.6732,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-26",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1494,
+        "lst_day_c": 18.98,
+        "ndvi": 0.6732,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-27",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1308,
+        "lst_day_c": 20.02,
+        "ndvi": 0.6732,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-28",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.127,
+        "lst_day_c": null,
+        "ndvi": 0.6732,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-29",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1233,
+        "lst_day_c": 18.5,
+        "ndvi": 0.6732,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-30",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1213,
+        "lst_day_c": 20.14,
+        "ndvi": 0.6732,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-01",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1209,
+        "lst_day_c": 18.34,
+        "ndvi": 0.6732,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-02",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1163,
+        "lst_day_c": null,
+        "ndvi": 0.6037,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-03",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.1123,
+        "lst_day_c": null,
+        "ndvi": 0.6037,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-04",
         "rainfall_mm": 0.0,
         "soil_moisture_m3m3": null,
         "lst_day_c": null,
-        "ndvi": 0.6711,
+        "ndvi": 0.6037,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-05",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": null,
+        "lst_day_c": null,
+        "ndvi": 0.6037,
         "ndvi_age_days": 0
       }
     ],
     "bhandara": [
       {
-        "date": "2026-03-27",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1586,
-        "lst_day_c": null,
-        "ndvi": 0.3329,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-28",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1543,
-        "lst_day_c": 35.8,
-        "ndvi": 0.3329,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-29",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1596,
-        "lst_day_c": 35.12,
-        "ndvi": 0.3329,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-30",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1859,
-        "lst_day_c": 34.27,
-        "ndvi": 0.3329,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-31",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2096,
-        "lst_day_c": null,
-        "ndvi": 0.3329,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-01",
-        "rainfall_mm": 21.1,
-        "soil_moisture_m3m3": 0.1988,
-        "lst_day_c": null,
-        "ndvi": 0.3329,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-02",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2188,
-        "lst_day_c": null,
-        "ndvi": 0.3329,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-03",
-        "rainfall_mm": 2.9,
-        "soil_moisture_m3m3": 0.2225,
-        "lst_day_c": 30.88,
-        "ndvi": 0.3329,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-04",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2288,
-        "lst_day_c": null,
-        "ndvi": 0.3329,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-05",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2076,
-        "lst_day_c": 27.03,
-        "ndvi": 0.3329,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-06",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1951,
-        "lst_day_c": null,
-        "ndvi": 0.382,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-07",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1784,
-        "lst_day_c": 32.05,
-        "ndvi": 0.382,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-08",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.186,
-        "lst_day_c": 31.5,
-        "ndvi": 0.382,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-09",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1745,
-        "lst_day_c": 31.36,
-        "ndvi": 0.382,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-10",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1632,
-        "lst_day_c": 33.75,
-        "ndvi": 0.382,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-11",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1579,
-        "lst_day_c": null,
-        "ndvi": 0.382,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-12",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1556,
-        "lst_day_c": 34.34,
-        "ndvi": 0.382,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-13",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1532,
-        "lst_day_c": 34.18,
-        "ndvi": 0.382,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-14",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1592,
-        "lst_day_c": 33.82,
-        "ndvi": 0.382,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-15",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1473,
-        "lst_day_c": 36.56,
-        "ndvi": 0.382,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-16",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.149,
-        "lst_day_c": null,
-        "ndvi": 0.3994,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-17",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1433,
-        "lst_day_c": 35.76,
-        "ndvi": 0.3994,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-18",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1425,
-        "lst_day_c": null,
-        "ndvi": 0.3994,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-19",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1444,
-        "lst_day_c": 32.59,
-        "ndvi": 0.3994,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-20",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1445,
-        "lst_day_c": null,
-        "ndvi": 0.3994,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-21",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1438,
-        "lst_day_c": null,
-        "ndvi": 0.3994,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-22",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1388,
-        "lst_day_c": 36.86,
-        "ndvi": 0.3994,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-23",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.136,
-        "lst_day_c": 35.35,
-        "ndvi": 0.3994,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-24",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.153,
-        "lst_day_c": 34.33,
-        "ndvi": 0.3994,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-25",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1467,
-        "lst_day_c": 37.95,
-        "ndvi": 0.3994,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-26",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1412,
-        "lst_day_c": null,
-        "ndvi": 0.4276,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-27",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1407,
-        "lst_day_c": 34.72,
-        "ndvi": 0.4276,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-28",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1415,
-        "lst_day_c": 34.92,
-        "ndvi": 0.4276,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-29",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1384,
-        "lst_day_c": null,
-        "ndvi": 0.4276,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-30",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1336,
-        "lst_day_c": 37.41,
-        "ndvi": 0.4276,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-01",
-        "rainfall_mm": 0.05,
-        "soil_moisture_m3m3": 0.1735,
-        "lst_day_c": null,
-        "ndvi": 0.4276,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-02",
-        "rainfall_mm": 0.86,
-        "soil_moisture_m3m3": 0.1881,
-        "lst_day_c": 33.23,
-        "ndvi": 0.4276,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-03",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.163,
-        "lst_day_c": 34.87,
-        "ndvi": 0.4276,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-04",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1488,
-        "lst_day_c": 30.34,
-        "ndvi": 0.4276,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-05",
-        "rainfall_mm": 0.34,
-        "soil_moisture_m3m3": 0.148,
-        "lst_day_c": 35.05,
-        "ndvi": 0.4276,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-06",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.196,
-        "lst_day_c": null,
-        "ndvi": 0.4635,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-07",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.196,
-        "lst_day_c": 32.13,
-        "ndvi": 0.4635,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-08",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1878,
-        "lst_day_c": 33.56,
-        "ndvi": 0.4635,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-09",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1803,
-        "lst_day_c": null,
-        "ndvi": 0.4635,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-10",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1754,
-        "lst_day_c": 32.32,
-        "ndvi": 0.4635,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-11",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1553,
-        "lst_day_c": null,
-        "ndvi": 0.4635,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-12",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1535,
-        "lst_day_c": 34.84,
-        "ndvi": 0.4635,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-13",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1711,
-        "lst_day_c": 31.91,
-        "ndvi": 0.4635,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-14",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1735,
-        "lst_day_c": 30.24,
-        "ndvi": 0.4635,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-15",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1636,
-        "lst_day_c": 34.72,
-        "ndvi": 0.4635,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-16",
-        "rainfall_mm": 3.84,
-        "soil_moisture_m3m3": 0.1505,
-        "lst_day_c": null,
-        "ndvi": 0.4232,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-17",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1721,
-        "lst_day_c": 26.59,
-        "ndvi": 0.4232,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-18",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.177,
-        "lst_day_c": 33.7,
-        "ndvi": 0.4232,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-19",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1559,
-        "lst_day_c": 30.73,
-        "ndvi": 0.4232,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-20",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1397,
-        "lst_day_c": 29.59,
-        "ndvi": 0.4232,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-21",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1231,
-        "lst_day_c": null,
-        "ndvi": 0.4232,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-22",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1205,
-        "lst_day_c": 34.12,
-        "ndvi": 0.4232,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-23",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.118,
-        "lst_day_c": 37.74,
-        "ndvi": 0.4232,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-24",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1047,
-        "lst_day_c": 29.94,
-        "ndvi": 0.4232,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-25",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.106,
-        "lst_day_c": 37.7,
-        "ndvi": 0.4232,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-26",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1122,
-        "lst_day_c": null,
-        "ndvi": 0.4347,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-27",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1135,
-        "lst_day_c": 36.4,
-        "ndvi": 0.4347,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-28",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1116,
-        "lst_day_c": 34.24,
-        "ndvi": 0.4347,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-29",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1106,
-        "lst_day_c": 31.96,
-        "ndvi": 0.4347,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-30",
-        "rainfall_mm": 23.04,
-        "soil_moisture_m3m3": 0.1689,
-        "lst_day_c": 33.49,
-        "ndvi": 0.4347,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-31",
-        "rainfall_mm": 0.02,
-        "soil_moisture_m3m3": 0.2024,
-        "lst_day_c": null,
-        "ndvi": 0.4347,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-01",
-        "rainfall_mm": 3.17,
-        "soil_moisture_m3m3": 0.1805,
-        "lst_day_c": 35.1,
-        "ndvi": 0.4347,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-02",
-        "rainfall_mm": 0.13,
-        "soil_moisture_m3m3": 0.1606,
-        "lst_day_c": 32.83,
-        "ndvi": 0.4347,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-03",
-        "rainfall_mm": 3.83,
-        "soil_moisture_m3m3": 0.133,
-        "lst_day_c": 32.1,
-        "ndvi": 0.4347,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-04",
-        "rainfall_mm": 0.16,
-        "soil_moisture_m3m3": 0.1299,
-        "lst_day_c": 33.3,
-        "ndvi": 0.4347,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-05",
-        "rainfall_mm": 0.91,
-        "soil_moisture_m3m3": 0.1242,
-        "lst_day_c": null,
-        "ndvi": 0.4277,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-06",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1118,
-        "lst_day_c": 35.15,
-        "ndvi": 0.4277,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-07",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1075,
-        "lst_day_c": 34.67,
-        "ndvi": 0.4277,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-08",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1083,
-        "lst_day_c": 32.98,
-        "ndvi": 0.4277,
-        "ndvi_age_days": 0
-      },
-      {
         "date": "2026-06-09",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.181,
+        "soil_moisture_m3m3": 0.1728,
         "lst_day_c": 31.91,
         "ndvi": 0.4277,
         "ndvi_age_days": 0
@@ -2055,7 +1463,7 @@
       {
         "date": "2026-06-10",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.178,
+        "soil_moisture_m3m3": 0.1908,
         "lst_day_c": null,
         "ndvi": 0.4277,
         "ndvi_age_days": 0
@@ -2063,7 +1471,7 @@
       {
         "date": "2026-06-11",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.149,
+        "soil_moisture_m3m3": 0.1606,
         "lst_day_c": 32.19,
         "ndvi": 0.4277,
         "ndvi_age_days": 0
@@ -2071,7 +1479,7 @@
       {
         "date": "2026-06-12",
         "rainfall_mm": 7.98,
-        "soil_moisture_m3m3": 0.1623,
+        "soil_moisture_m3m3": 0.1756,
         "lst_day_c": 28.87,
         "ndvi": 0.4277,
         "ndvi_age_days": 0
@@ -2079,7 +1487,7 @@
       {
         "date": "2026-06-13",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2031,
+        "soil_moisture_m3m3": 0.2082,
         "lst_day_c": null,
         "ndvi": 0.4277,
         "ndvi_age_days": 0
@@ -2087,7 +1495,7 @@
       {
         "date": "2026-06-14",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2012,
+        "soil_moisture_m3m3": 0.1986,
         "lst_day_c": 32.47,
         "ndvi": 0.4277,
         "ndvi_age_days": 0
@@ -2095,7 +1503,7 @@
       {
         "date": "2026-06-15",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.185,
+        "soil_moisture_m3m3": 0.1871,
         "lst_day_c": null,
         "ndvi": 0.4249,
         "ndvi_age_days": 0
@@ -2103,7 +1511,7 @@
       {
         "date": "2026-06-16",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1547,
+        "soil_moisture_m3m3": 0.1877,
         "lst_day_c": 33.84,
         "ndvi": 0.4249,
         "ndvi_age_days": 0
@@ -2111,7 +1519,7 @@
       {
         "date": "2026-06-17",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1182,
+        "soil_moisture_m3m3": 0.1447,
         "lst_day_c": null,
         "ndvi": 0.4249,
         "ndvi_age_days": 0
@@ -2119,7 +1527,7 @@
       {
         "date": "2026-06-18",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.152,
+        "soil_moisture_m3m3": 0.1706,
         "lst_day_c": null,
         "ndvi": 0.4249,
         "ndvi_age_days": 0
@@ -2127,7 +1535,7 @@
       {
         "date": "2026-06-19",
         "rainfall_mm": 0.75,
-        "soil_moisture_m3m3": 0.1672,
+        "soil_moisture_m3m3": 0.1528,
         "lst_day_c": null,
         "ndvi": 0.4249,
         "ndvi_age_days": 0
@@ -2135,7 +1543,7 @@
       {
         "date": "2026-06-20",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1255,
+        "soil_moisture_m3m3": 0.105,
         "lst_day_c": null,
         "ndvi": 0.4249,
         "ndvi_age_days": 0
@@ -2143,7 +1551,7 @@
       {
         "date": "2026-06-21",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1228,
+        "soil_moisture_m3m3": 0.1,
         "lst_day_c": 34.53,
         "ndvi": 0.4249,
         "ndvi_age_days": 0
@@ -2151,7 +1559,7 @@
       {
         "date": "2026-06-22",
         "rainfall_mm": 2.96,
-        "soil_moisture_m3m3": 0.133,
+        "soil_moisture_m3m3": 0.1005,
         "lst_day_c": 33.05,
         "ndvi": 0.4249,
         "ndvi_age_days": 0
@@ -2159,7 +1567,7 @@
       {
         "date": "2026-06-23",
         "rainfall_mm": 15.38,
-        "soil_moisture_m3m3": 0.2418,
+        "soil_moisture_m3m3": 0.1982,
         "lst_day_c": null,
         "ndvi": 0.4249,
         "ndvi_age_days": 0
@@ -2167,7 +1575,7 @@
       {
         "date": "2026-06-24",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2298,
+        "soil_moisture_m3m3": 0.2456,
         "lst_day_c": 30.96,
         "ndvi": 0.4249,
         "ndvi_age_days": 0
@@ -2175,7 +1583,7 @@
       {
         "date": "2026-06-25",
         "rainfall_mm": 15.38,
-        "soil_moisture_m3m3": 0.2146,
+        "soil_moisture_m3m3": 0.2356,
         "lst_day_c": null,
         "ndvi": 0.4124,
         "ndvi_age_days": 0
@@ -2183,7 +1591,7 @@
       {
         "date": "2026-06-26",
         "rainfall_mm": 10.86,
-        "soil_moisture_m3m3": 0.2327,
+        "soil_moisture_m3m3": 0.2369,
         "lst_day_c": null,
         "ndvi": 0.4124,
         "ndvi_age_days": 0
@@ -2191,7 +1599,7 @@
       {
         "date": "2026-06-27",
         "rainfall_mm": 16.07,
-        "soil_moisture_m3m3": 0.2603,
+        "soil_moisture_m3m3": 0.2375,
         "lst_day_c": null,
         "ndvi": 0.4124,
         "ndvi_age_days": 0
@@ -2199,7 +1607,7 @@
       {
         "date": "2026-06-28",
         "rainfall_mm": 8.04,
-        "soil_moisture_m3m3": 0.2439,
+        "soil_moisture_m3m3": 0.2464,
         "lst_day_c": null,
         "ndvi": 0.4124,
         "ndvi_age_days": 0
@@ -2207,7 +1615,7 @@
       {
         "date": "2026-06-29",
         "rainfall_mm": 31.02,
-        "soil_moisture_m3m3": 0.2617,
+        "soil_moisture_m3m3": 0.2445,
         "lst_day_c": null,
         "ndvi": 0.4124,
         "ndvi_age_days": 0
@@ -2215,7 +1623,7 @@
       {
         "date": "2026-06-30",
         "rainfall_mm": 17.67,
-        "soil_moisture_m3m3": 0.2623,
+        "soil_moisture_m3m3": 0.24,
         "lst_day_c": null,
         "ndvi": 0.4124,
         "ndvi_age_days": 0
@@ -2223,7 +1631,7 @@
       {
         "date": "2026-07-01",
         "rainfall_mm": 10.07,
-        "soil_moisture_m3m3": 0.2818,
+        "soil_moisture_m3m3": 0.2695,
         "lst_day_c": null,
         "ndvi": 0.4124,
         "ndvi_age_days": 0
@@ -2231,7 +1639,7 @@
       {
         "date": "2026-07-02",
         "rainfall_mm": 17.53,
-        "soil_moisture_m3m3": 0.3026,
+        "soil_moisture_m3m3": 0.2862,
         "lst_day_c": null,
         "ndvi": 0.4124,
         "ndvi_age_days": 0
@@ -2239,7 +1647,7 @@
       {
         "date": "2026-07-03",
         "rainfall_mm": 26.87,
-        "soil_moisture_m3m3": 0.3467,
+        "soil_moisture_m3m3": 0.3315,
         "lst_day_c": null,
         "ndvi": 0.4124,
         "ndvi_age_days": 0
@@ -2247,7 +1655,7 @@
       {
         "date": "2026-07-04",
         "rainfall_mm": 19.51,
-        "soil_moisture_m3m3": 0.3346,
+        "soil_moisture_m3m3": 0.3223,
         "lst_day_c": null,
         "ndvi": 0.4124,
         "ndvi_age_days": 0
@@ -2255,7 +1663,7 @@
       {
         "date": "2026-07-05",
         "rainfall_mm": 23.85,
-        "soil_moisture_m3m3": 0.3552,
+        "soil_moisture_m3m3": 0.3375,
         "lst_day_c": null,
         "ndvi": 0.5259,
         "ndvi_age_days": 0
@@ -2263,7 +1671,7 @@
       {
         "date": "2026-07-06",
         "rainfall_mm": 42.73,
-        "soil_moisture_m3m3": 0.3521,
+        "soil_moisture_m3m3": 0.3313,
         "lst_day_c": null,
         "ndvi": 0.5259,
         "ndvi_age_days": 0
@@ -2271,7 +1679,7 @@
       {
         "date": "2026-07-07",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3564,
+        "soil_moisture_m3m3": 0.3403,
         "lst_day_c": null,
         "ndvi": 0.5259,
         "ndvi_age_days": 0
@@ -2279,7 +1687,7 @@
       {
         "date": "2026-07-08",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3388,
+        "soil_moisture_m3m3": 0.3389,
         "lst_day_c": null,
         "ndvi": 0.5259,
         "ndvi_age_days": 0
@@ -2287,7 +1695,7 @@
       {
         "date": "2026-07-09",
         "rainfall_mm": 1.19,
-        "soil_moisture_m3m3": 0.3362,
+        "soil_moisture_m3m3": 0.3406,
         "lst_day_c": null,
         "ndvi": 0.5259,
         "ndvi_age_days": 0
@@ -2295,7 +1703,7 @@
       {
         "date": "2026-07-10",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.329,
+        "soil_moisture_m3m3": 0.3279,
         "lst_day_c": null,
         "ndvi": 0.5259,
         "ndvi_age_days": 0
@@ -2303,7 +1711,7 @@
       {
         "date": "2026-07-11",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3102,
+        "soil_moisture_m3m3": 0.307,
         "lst_day_c": null,
         "ndvi": 0.5259,
         "ndvi_age_days": 0
@@ -2311,7 +1719,7 @@
       {
         "date": "2026-07-12",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.292,
+        "soil_moisture_m3m3": 0.2908,
         "lst_day_c": 24.29,
         "ndvi": 0.5259,
         "ndvi_age_days": 0
@@ -2319,7 +1727,7 @@
       {
         "date": "2026-07-13",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2874,
+        "soil_moisture_m3m3": 0.2789,
         "lst_day_c": null,
         "ndvi": 0.5259,
         "ndvi_age_days": 0
@@ -2327,7 +1735,7 @@
       {
         "date": "2026-07-14",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.293,
+        "soil_moisture_m3m3": 0.2833,
         "lst_day_c": null,
         "ndvi": 0.5259,
         "ndvi_age_days": 0
@@ -2335,7 +1743,7 @@
       {
         "date": "2026-07-15",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2896,
+        "soil_moisture_m3m3": 0.2897,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2343,7 +1751,7 @@
       {
         "date": "2026-07-16",
         "rainfall_mm": 10.33,
-        "soil_moisture_m3m3": 0.3486,
+        "soil_moisture_m3m3": 0.3187,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2351,7 +1759,7 @@
       {
         "date": "2026-07-17",
         "rainfall_mm": 20.75,
-        "soil_moisture_m3m3": 0.3825,
+        "soil_moisture_m3m3": 0.3312,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2359,7 +1767,7 @@
       {
         "date": "2026-07-18",
         "rainfall_mm": 11.77,
-        "soil_moisture_m3m3": 0.3908,
+        "soil_moisture_m3m3": 0.3263,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2367,7 +1775,7 @@
       {
         "date": "2026-07-19",
         "rainfall_mm": 10.93,
-        "soil_moisture_m3m3": 0.3915,
+        "soil_moisture_m3m3": 0.3384,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2375,7 +1783,7 @@
       {
         "date": "2026-07-20",
         "rainfall_mm": 25.81,
-        "soil_moisture_m3m3": 0.4032,
+        "soil_moisture_m3m3": 0.3423,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2383,7 +1791,7 @@
       {
         "date": "2026-07-21",
         "rainfall_mm": 56.32,
-        "soil_moisture_m3m3": 0.435,
+        "soil_moisture_m3m3": 0.3646,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2391,7 +1799,7 @@
       {
         "date": "2026-07-22",
         "rainfall_mm": 5.41,
-        "soil_moisture_m3m3": 0.4369,
+        "soil_moisture_m3m3": 0.3782,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2399,7 +1807,7 @@
       {
         "date": "2026-07-23",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4362,
+        "soil_moisture_m3m3": 0.3794,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2407,7 +1815,7 @@
       {
         "date": "2026-07-24",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4139,
+        "soil_moisture_m3m3": 0.3705,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2415,7 +1823,7 @@
       {
         "date": "2026-07-25",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4126,
+        "soil_moisture_m3m3": 0.3728,
         "lst_day_c": null,
         "ndvi": 0.4908,
         "ndvi_age_days": 0
@@ -2423,7 +1831,7 @@
       {
         "date": "2026-07-26",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4165,
+        "soil_moisture_m3m3": 0.3797,
         "lst_day_c": null,
         "ndvi": 0.4908,
         "ndvi_age_days": 0
@@ -2431,7 +1839,7 @@
       {
         "date": "2026-07-27",
         "rainfall_mm": 34.67,
-        "soil_moisture_m3m3": 0.4408,
+        "soil_moisture_m3m3": 0.3875,
         "lst_day_c": null,
         "ndvi": 0.4908,
         "ndvi_age_days": 0
@@ -2439,7 +1847,7 @@
       {
         "date": "2026-07-28",
         "rainfall_mm": 60.56,
-        "soil_moisture_m3m3": 0.4579,
+        "soil_moisture_m3m3": 0.4085,
         "lst_day_c": null,
         "ndvi": 0.4908,
         "ndvi_age_days": 0
@@ -2447,7 +1855,7 @@
       {
         "date": "2026-07-29",
         "rainfall_mm": 31.85,
-        "soil_moisture_m3m3": 0.4797,
+        "soil_moisture_m3m3": 0.4496,
         "lst_day_c": null,
         "ndvi": 0.4908,
         "ndvi_age_days": 0
@@ -2455,7 +1863,7 @@
       {
         "date": "2026-07-30",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4681,
+        "soil_moisture_m3m3": 0.4556,
         "lst_day_c": null,
         "ndvi": 0.4908,
         "ndvi_age_days": 0
@@ -2463,7 +1871,7 @@
       {
         "date": "2026-07-31",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4705,
+        "soil_moisture_m3m3": 0.4551,
         "lst_day_c": null,
         "ndvi": 0.4908,
         "ndvi_age_days": 0
@@ -2471,7 +1879,7 @@
       {
         "date": "2026-08-01",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4605,
+        "soil_moisture_m3m3": 0.4459,
         "lst_day_c": null,
         "ndvi": 0.4908,
         "ndvi_age_days": 0
@@ -2479,7 +1887,7 @@
       {
         "date": "2026-08-02",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4621,
+        "soil_moisture_m3m3": 0.4489,
         "lst_day_c": null,
         "ndvi": 0.4908,
         "ndvi_age_days": 0
@@ -2487,7 +1895,7 @@
       {
         "date": "2026-08-03",
         "rainfall_mm": 9.06,
-        "soil_moisture_m3m3": 0.4607,
+        "soil_moisture_m3m3": 0.4428,
         "lst_day_c": null,
         "ndvi": 0.4908,
         "ndvi_age_days": 0
@@ -2495,7 +1903,7 @@
       {
         "date": "2026-08-04",
         "rainfall_mm": 15.5,
-        "soil_moisture_m3m3": 0.4767,
+        "soil_moisture_m3m3": 0.458,
         "lst_day_c": null,
         "ndvi": 0.5483,
         "ndvi_age_days": 0
@@ -2503,7 +1911,7 @@
       {
         "date": "2026-08-05",
         "rainfall_mm": 8.11,
-        "soil_moisture_m3m3": 0.4767,
+        "soil_moisture_m3m3": 0.4551,
         "lst_day_c": null,
         "ndvi": 0.5483,
         "ndvi_age_days": 0
@@ -2511,7 +1919,7 @@
       {
         "date": "2026-08-06",
         "rainfall_mm": 9.58,
-        "soil_moisture_m3m3": 0.4732,
+        "soil_moisture_m3m3": 0.462,
         "lst_day_c": null,
         "ndvi": 0.5483,
         "ndvi_age_days": 0
@@ -2519,7 +1927,7 @@
       {
         "date": "2026-08-07",
         "rainfall_mm": 6.74,
-        "soil_moisture_m3m3": 0.482,
+        "soil_moisture_m3m3": 0.4693,
         "lst_day_c": null,
         "ndvi": 0.5483,
         "ndvi_age_days": 0
@@ -2527,7 +1935,7 @@
       {
         "date": "2026-08-08",
         "rainfall_mm": 26.97,
-        "soil_moisture_m3m3": 0.4938,
+        "soil_moisture_m3m3": 0.4776,
         "lst_day_c": null,
         "ndvi": 0.5483,
         "ndvi_age_days": 0
@@ -2535,7 +1943,7 @@
       {
         "date": "2026-08-09",
         "rainfall_mm": 20.23,
-        "soil_moisture_m3m3": 0.4913,
+        "soil_moisture_m3m3": 0.4831,
         "lst_day_c": null,
         "ndvi": 0.5483,
         "ndvi_age_days": 0
@@ -2543,7 +1951,7 @@
       {
         "date": "2026-08-10",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4881,
+        "soil_moisture_m3m3": 0.4819,
         "lst_day_c": null,
         "ndvi": 0.5483,
         "ndvi_age_days": 0
@@ -2551,7 +1959,7 @@
       {
         "date": "2026-08-11",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4904,
+        "soil_moisture_m3m3": 0.4792,
         "lst_day_c": null,
         "ndvi": 0.5483,
         "ndvi_age_days": 0
@@ -2559,7 +1967,7 @@
       {
         "date": "2026-08-12",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4857,
+        "soil_moisture_m3m3": 0.4825,
         "lst_day_c": null,
         "ndvi": 0.5483,
         "ndvi_age_days": 0
@@ -2567,7 +1975,7 @@
       {
         "date": "2026-08-13",
         "rainfall_mm": 6.64,
-        "soil_moisture_m3m3": 0.4791,
+        "soil_moisture_m3m3": 0.4789,
         "lst_day_c": null,
         "ndvi": 0.5483,
         "ndvi_age_days": 0
@@ -2575,7 +1983,7 @@
       {
         "date": "2026-08-14",
         "rainfall_mm": 1.9,
-        "soil_moisture_m3m3": 0.4887,
+        "soil_moisture_m3m3": 0.4892,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2583,7 +1991,7 @@
       {
         "date": "2026-08-15",
         "rainfall_mm": 27.55,
-        "soil_moisture_m3m3": 0.499,
+        "soil_moisture_m3m3": 0.4879,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2591,7 +1999,7 @@
       {
         "date": "2026-08-16",
         "rainfall_mm": 21.89,
-        "soil_moisture_m3m3": 0.4995,
+        "soil_moisture_m3m3": 0.4819,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2599,7 +2007,7 @@
       {
         "date": "2026-08-17",
         "rainfall_mm": 19.52,
-        "soil_moisture_m3m3": 0.4979,
+        "soil_moisture_m3m3": 0.4823,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2607,7 +2015,7 @@
       {
         "date": "2026-08-18",
         "rainfall_mm": 4.07,
-        "soil_moisture_m3m3": 0.4981,
+        "soil_moisture_m3m3": 0.4807,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2615,7 +2023,7 @@
       {
         "date": "2026-08-19",
         "rainfall_mm": 27.83,
-        "soil_moisture_m3m3": 0.5028,
+        "soil_moisture_m3m3": 0.4866,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2623,7 +2031,7 @@
       {
         "date": "2026-08-20",
         "rainfall_mm": 0.81,
-        "soil_moisture_m3m3": 0.492,
+        "soil_moisture_m3m3": 0.4783,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2631,7 +2039,7 @@
       {
         "date": "2026-08-21",
         "rainfall_mm": 11.23,
-        "soil_moisture_m3m3": 0.4978,
+        "soil_moisture_m3m3": 0.4903,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2639,7 +2047,7 @@
       {
         "date": "2026-08-22",
         "rainfall_mm": 10.63,
-        "soil_moisture_m3m3": 0.5029,
+        "soil_moisture_m3m3": 0.4943,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2647,7 +2055,7 @@
       {
         "date": "2026-08-23",
         "rainfall_mm": 26.27,
-        "soil_moisture_m3m3": 0.5019,
+        "soil_moisture_m3m3": 0.4926,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2655,7 +2063,7 @@
       {
         "date": "2026-08-24",
         "rainfall_mm": 11.73,
-        "soil_moisture_m3m3": 0.5032,
+        "soil_moisture_m3m3": 0.4946,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2663,7 +2071,7 @@
       {
         "date": "2026-08-25",
         "rainfall_mm": 16.63,
-        "soil_moisture_m3m3": 0.5014,
+        "soil_moisture_m3m3": 0.494,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2671,7 +2079,7 @@
       {
         "date": "2026-08-26",
         "rainfall_mm": 2.75,
-        "soil_moisture_m3m3": 0.4949,
+        "soil_moisture_m3m3": 0.4921,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2679,7 +2087,7 @@
       {
         "date": "2026-08-27",
         "rainfall_mm": 0.09,
-        "soil_moisture_m3m3": 0.491,
+        "soil_moisture_m3m3": 0.4944,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2687,7 +2095,7 @@
       {
         "date": "2026-08-28",
         "rainfall_mm": 4.6,
-        "soil_moisture_m3m3": 0.4904,
+        "soil_moisture_m3m3": 0.4914,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2695,7 +2103,7 @@
       {
         "date": "2026-08-29",
         "rainfall_mm": 21.66,
-        "soil_moisture_m3m3": 0.498,
+        "soil_moisture_m3m3": 0.5034,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2703,7 +2111,7 @@
       {
         "date": "2026-08-30",
         "rainfall_mm": 3.04,
-        "soil_moisture_m3m3": 0.4973,
+        "soil_moisture_m3m3": 0.5064,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -2711,785 +2119,785 @@
       {
         "date": "2026-08-31",
         "rainfall_mm": 0.67,
-        "soil_moisture_m3m3": 0.4924,
+        "soil_moisture_m3m3": 0.5022,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
       },
       {
         "date": "2026-09-01",
-        "rainfall_mm": 3.79,
-        "soil_moisture_m3m3": 0.4914,
+        "rainfall_mm": 2.89,
+        "soil_moisture_m3m3": 0.4945,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
       },
       {
         "date": "2026-09-02",
-        "rainfall_mm": 32.16,
-        "soil_moisture_m3m3": 0.5061,
+        "rainfall_mm": 9.41,
+        "soil_moisture_m3m3": 0.5018,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
       },
       {
         "date": "2026-09-03",
-        "rainfall_mm": 13.92,
-        "soil_moisture_m3m3": 0.5053,
-        "lst_day_c": null,
-        "ndvi": 0.6629,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-09-04",
-        "rainfall_mm": 8.0,
-        "soil_moisture_m3m3": 0.505,
-        "lst_day_c": null,
-        "ndvi": 0.6629,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-09-05",
-        "rainfall_mm": 6.3,
+        "rainfall_mm": 12.67,
         "soil_moisture_m3m3": 0.5039,
         "lst_day_c": null,
         "ndvi": 0.6629,
         "ndvi_age_days": 0
       },
       {
+        "date": "2026-09-04",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.5056,
+        "lst_day_c": null,
+        "ndvi": 0.6629,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-05",
+        "rainfall_mm": 2.57,
+        "soil_moisture_m3m3": 0.503,
+        "lst_day_c": null,
+        "ndvi": 0.6629,
+        "ndvi_age_days": 0
+      },
+      {
         "date": "2026-09-06",
-        "rainfall_mm": 0.64,
-        "soil_moisture_m3m3": 0.4968,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.5012,
         "lst_day_c": null,
         "ndvi": 0.6629,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-07",
-        "rainfall_mm": 2.92,
-        "soil_moisture_m3m3": 0.4931,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4966,
         "lst_day_c": 26.36,
         "ndvi": 0.6629,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-08",
-        "rainfall_mm": 9.73,
-        "soil_moisture_m3m3": 0.4935,
-        "lst_day_c": null,
+        "rainfall_mm": 8.1,
+        "soil_moisture_m3m3": 0.4894,
+        "lst_day_c": 25.14,
         "ndvi": 0.6629,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-09",
-        "rainfall_mm": 2.58,
-        "soil_moisture_m3m3": 0.4837,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4799,
         "lst_day_c": null,
         "ndvi": 0.6629,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-10",
-        "rainfall_mm": 0.58,
-        "soil_moisture_m3m3": 0.4741,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4727,
         "lst_day_c": null,
         "ndvi": 0.6629,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-11",
-        "rainfall_mm": 5.86,
-        "soil_moisture_m3m3": 0.4855,
+        "rainfall_mm": 19.62,
+        "soil_moisture_m3m3": 0.4981,
         "lst_day_c": null,
         "ndvi": 0.6629,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-12",
-        "rainfall_mm": 29.83,
-        "soil_moisture_m3m3": 0.4985,
+        "rainfall_mm": 29.06,
+        "soil_moisture_m3m3": 0.504,
         "lst_day_c": null,
         "ndvi": 0.6629,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-13",
-        "rainfall_mm": 11.57,
-        "soil_moisture_m3m3": 0.4958,
+        "rainfall_mm": 1.71,
+        "soil_moisture_m3m3": 0.5053,
         "lst_day_c": null,
         "ndvi": 0.6813,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-14",
-        "rainfall_mm": 0.26,
-        "soil_moisture_m3m3": 0.4892,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.5031,
         "lst_day_c": null,
         "ndvi": 0.6813,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-15",
-        "rainfall_mm": 0.19,
-        "soil_moisture_m3m3": 0.4833,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4976,
         "lst_day_c": null,
         "ndvi": 0.6813,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-16",
-        "rainfall_mm": 1.36,
-        "soil_moisture_m3m3": 0.4714,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4907,
         "lst_day_c": null,
         "ndvi": 0.6813,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-17",
-        "rainfall_mm": 1.95,
-        "soil_moisture_m3m3": 0.4646,
-        "lst_day_c": null,
+        "rainfall_mm": 4.78,
+        "soil_moisture_m3m3": 0.4777,
+        "lst_day_c": 27.74,
         "ndvi": 0.6813,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-18",
-        "rainfall_mm": 32.19,
-        "soil_moisture_m3m3": 0.4767,
+        "rainfall_mm": 27.83,
+        "soil_moisture_m3m3": 0.4826,
         "lst_day_c": 26.25,
         "ndvi": 0.6813,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-19",
-        "rainfall_mm": 0.27,
-        "soil_moisture_m3m3": 0.4834,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4892,
         "lst_day_c": null,
         "ndvi": 0.6813,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-20",
-        "rainfall_mm": 2.32,
-        "soil_moisture_m3m3": null,
+        "rainfall_mm": 9.28,
+        "soil_moisture_m3m3": 0.4841,
         "lst_day_c": 26.65,
         "ndvi": 0.6813,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-21",
-        "rainfall_mm": 0.23,
-        "soil_moisture_m3m3": null,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4798,
         "lst_day_c": null,
         "ndvi": 0.6813,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-22",
+        "rainfall_mm": 45.61,
+        "soil_moisture_m3m3": 0.4713,
+        "lst_day_c": 25.17,
+        "ndvi": 0.6813,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-23",
+        "rainfall_mm": 24.88,
+        "soil_moisture_m3m3": 0.4741,
+        "lst_day_c": null,
+        "ndvi": 0.6827,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-24",
+        "rainfall_mm": 33.39,
+        "soil_moisture_m3m3": 0.4766,
+        "lst_day_c": null,
+        "ndvi": 0.6827,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-25",
+        "rainfall_mm": 49.33,
+        "soil_moisture_m3m3": 0.4857,
+        "lst_day_c": null,
+        "ndvi": 0.6827,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-26",
+        "rainfall_mm": 18.54,
+        "soil_moisture_m3m3": 0.4678,
+        "lst_day_c": null,
+        "ndvi": 0.6827,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-27",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4621,
+        "lst_day_c": 25.48,
+        "ndvi": 0.6827,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-28",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4561,
+        "lst_day_c": 26.41,
+        "ndvi": 0.6827,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-29",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4465,
+        "lst_day_c": 26.26,
+        "ndvi": 0.6827,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-30",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4385,
+        "lst_day_c": 27.16,
+        "ndvi": 0.6827,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-01",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4336,
+        "lst_day_c": null,
+        "ndvi": 0.6827,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-02",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4269,
+        "lst_day_c": 27.58,
+        "ndvi": 0.6827,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-03",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4213,
+        "lst_day_c": 26.31,
+        "ndvi": 0.6856,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-04",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.413,
+        "lst_day_c": 27.57,
+        "ndvi": 0.6856,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-05",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4122,
+        "lst_day_c": 26.09,
+        "ndvi": 0.6856,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-06",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4189,
+        "lst_day_c": null,
+        "ndvi": 0.6856,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-07",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4151,
+        "lst_day_c": 25.41,
+        "ndvi": 0.6856,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-08",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.406,
+        "lst_day_c": 26.77,
+        "ndvi": 0.6856,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-09",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3922,
+        "lst_day_c": 26.83,
+        "ndvi": 0.6856,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-10",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3793,
+        "lst_day_c": 27.55,
+        "ndvi": 0.6856,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-11",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3758,
+        "lst_day_c": null,
+        "ndvi": 0.6856,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-12",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3617,
+        "lst_day_c": 26.7,
+        "ndvi": 0.6856,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-13",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3589,
+        "lst_day_c": 26.97,
+        "ndvi": 0.6524,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-14",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3575,
+        "lst_day_c": 24.79,
+        "ndvi": 0.6524,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-15",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3499,
+        "lst_day_c": 26.7,
+        "ndvi": 0.6524,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-16",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3447,
+        "lst_day_c": null,
+        "ndvi": 0.6524,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-17",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3382,
+        "lst_day_c": null,
+        "ndvi": 0.6524,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-18",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3374,
+        "lst_day_c": null,
+        "ndvi": 0.6524,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-19",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3325,
+        "lst_day_c": null,
+        "ndvi": 0.6524,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-20",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3234,
+        "lst_day_c": 26.89,
+        "ndvi": 0.6524,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-21",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3225,
+        "lst_day_c": null,
+        "ndvi": 0.6524,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-22",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3165,
+        "lst_day_c": 25.48,
+        "ndvi": 0.6524,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-23",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.31,
+        "lst_day_c": null,
+        "ndvi": 0.6355,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-24",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3084,
+        "lst_day_c": 23.67,
+        "ndvi": 0.6355,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-25",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3086,
+        "lst_day_c": 24.84,
+        "ndvi": 0.6355,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-26",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3065,
+        "lst_day_c": 25.12,
+        "ndvi": 0.6355,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-27",
+        "rainfall_mm": 0.93,
+        "soil_moisture_m3m3": 0.2977,
+        "lst_day_c": 23.82,
+        "ndvi": 0.6355,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-28",
+        "rainfall_mm": 1.16,
+        "soil_moisture_m3m3": 0.3089,
+        "lst_day_c": null,
+        "ndvi": 0.6355,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-29",
+        "rainfall_mm": 0.08,
+        "soil_moisture_m3m3": 0.3201,
+        "lst_day_c": null,
+        "ndvi": 0.6355,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-30",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3105,
+        "lst_day_c": 23.67,
+        "ndvi": 0.6355,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-31",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3116,
+        "lst_day_c": 23.21,
+        "ndvi": 0.6355,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-01",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3031,
+        "lst_day_c": 24.66,
+        "ndvi": 0.6355,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-02",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2958,
+        "lst_day_c": 25.91,
+        "ndvi": 0.5873,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-03",
+        "rainfall_mm": 0.01,
+        "soil_moisture_m3m3": 0.2907,
+        "lst_day_c": null,
+        "ndvi": 0.5873,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-04",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2878,
+        "lst_day_c": 21.78,
+        "ndvi": 0.5873,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-05",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2848,
+        "lst_day_c": 25.29,
+        "ndvi": 0.5873,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-06",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2784,
+        "lst_day_c": 23.21,
+        "ndvi": 0.5873,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-07",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2754,
+        "lst_day_c": 24.5,
+        "ndvi": 0.5873,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-08",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2756,
+        "lst_day_c": 21.32,
+        "ndvi": 0.5873,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-09",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2742,
+        "lst_day_c": 23.64,
+        "ndvi": 0.5873,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-10",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2763,
+        "lst_day_c": 23.84,
+        "ndvi": 0.5873,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-11",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2754,
+        "lst_day_c": 21.36,
+        "ndvi": 0.5873,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-12",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2706,
+        "lst_day_c": 23.56,
+        "ndvi": 0.5546,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-13",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2733,
+        "lst_day_c": 20.73,
+        "ndvi": 0.5546,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-14",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2697,
+        "lst_day_c": 22.95,
+        "ndvi": 0.5546,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-15",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2646,
+        "lst_day_c": 22.79,
+        "ndvi": 0.5546,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-16",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2642,
+        "lst_day_c": null,
+        "ndvi": 0.5546,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-17",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2622,
+        "lst_day_c": 23.08,
+        "ndvi": 0.5546,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-18",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2642,
+        "lst_day_c": null,
+        "ndvi": 0.5546,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-19",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2547,
+        "lst_day_c": 20.53,
+        "ndvi": 0.5546,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-20",
+        "rainfall_mm": 0.43,
+        "soil_moisture_m3m3": 0.263,
+        "lst_day_c": 21.19,
+        "ndvi": 0.5546,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-21",
+        "rainfall_mm": 0.04,
+        "soil_moisture_m3m3": 0.2878,
+        "lst_day_c": null,
+        "ndvi": 0.5546,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-22",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2759,
+        "lst_day_c": null,
+        "ndvi": 0.5359,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-23",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2701,
+        "lst_day_c": null,
+        "ndvi": 0.5359,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-24",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2606,
+        "lst_day_c": 22.6,
+        "ndvi": 0.5359,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-25",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2561,
+        "lst_day_c": 22.82,
+        "ndvi": 0.5359,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-26",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2571,
+        "lst_day_c": 19.65,
+        "ndvi": 0.5359,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-27",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2448,
+        "lst_day_c": 21.27,
+        "ndvi": 0.5359,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-28",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2458,
+        "lst_day_c": null,
+        "ndvi": 0.5359,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-29",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2477,
+        "lst_day_c": 18.97,
+        "ndvi": 0.5359,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-30",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2484,
+        "lst_day_c": 20.29,
+        "ndvi": 0.5359,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-01",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2473,
+        "lst_day_c": null,
+        "ndvi": 0.5359,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-02",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2453,
+        "lst_day_c": null,
+        "ndvi": 0.5135,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-03",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2395,
+        "lst_day_c": null,
+        "ndvi": 0.5135,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-04",
         "rainfall_mm": 0.0,
         "soil_moisture_m3m3": null,
         "lst_day_c": null,
-        "ndvi": 0.6813,
+        "ndvi": 0.5135,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-05",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": null,
+        "lst_day_c": null,
+        "ndvi": 0.5135,
         "ndvi_age_days": 0
       }
     ],
     "nagpur": [
       {
-        "date": "2026-03-27",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1477,
-        "lst_day_c": null,
-        "ndvi": 0.2768,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-28",
-        "rainfall_mm": 6.16,
-        "soil_moisture_m3m3": 0.1457,
-        "lst_day_c": 38.36,
-        "ndvi": 0.2768,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-29",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1424,
-        "lst_day_c": 37.43,
-        "ndvi": 0.2768,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-30",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1676,
-        "lst_day_c": 36.03,
-        "ndvi": 0.2768,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-03-31",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1956,
-        "lst_day_c": null,
-        "ndvi": 0.2768,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-01",
-        "rainfall_mm": 23.16,
-        "soil_moisture_m3m3": 0.1882,
-        "lst_day_c": null,
-        "ndvi": 0.2768,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-02",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2361,
-        "lst_day_c": null,
-        "ndvi": 0.2768,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-03",
-        "rainfall_mm": 0.47,
-        "soil_moisture_m3m3": 0.2236,
-        "lst_day_c": 32.03,
-        "ndvi": 0.2768,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-04",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2321,
-        "lst_day_c": null,
-        "ndvi": 0.2768,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-05",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2103,
-        "lst_day_c": 29.33,
-        "ndvi": 0.2768,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-06",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1987,
-        "lst_day_c": null,
-        "ndvi": 0.2823,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-07",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1866,
-        "lst_day_c": 34.0,
-        "ndvi": 0.2823,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-08",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1853,
-        "lst_day_c": 33.44,
-        "ndvi": 0.2823,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-09",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1716,
-        "lst_day_c": 33.64,
-        "ndvi": 0.2823,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-10",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1618,
-        "lst_day_c": 36.87,
-        "ndvi": 0.2823,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-11",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1485,
-        "lst_day_c": null,
-        "ndvi": 0.2823,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-12",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1423,
-        "lst_day_c": 38.42,
-        "ndvi": 0.2823,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-13",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1406,
-        "lst_day_c": 37.97,
-        "ndvi": 0.2823,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-14",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1422,
-        "lst_day_c": 36.76,
-        "ndvi": 0.2823,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-15",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1294,
-        "lst_day_c": 41.92,
-        "ndvi": 0.2823,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-16",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1358,
-        "lst_day_c": null,
-        "ndvi": 0.2714,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-17",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1395,
-        "lst_day_c": 38.51,
-        "ndvi": 0.2714,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-18",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1441,
-        "lst_day_c": null,
-        "ndvi": 0.2714,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-19",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1352,
-        "lst_day_c": 38.98,
-        "ndvi": 0.2714,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-20",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1373,
-        "lst_day_c": null,
-        "ndvi": 0.2714,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-21",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1388,
-        "lst_day_c": null,
-        "ndvi": 0.2714,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-22",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1248,
-        "lst_day_c": 40.33,
-        "ndvi": 0.2714,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-23",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.124,
-        "lst_day_c": 42.02,
-        "ndvi": 0.2714,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-24",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1328,
-        "lst_day_c": 39.39,
-        "ndvi": 0.2714,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-25",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1302,
-        "lst_day_c": 43.37,
-        "ndvi": 0.2714,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-26",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1275,
-        "lst_day_c": null,
-        "ndvi": 0.2541,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-27",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1277,
-        "lst_day_c": 35.0,
-        "ndvi": 0.2541,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-28",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1279,
-        "lst_day_c": 41.3,
-        "ndvi": 0.2541,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-29",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1257,
-        "lst_day_c": null,
-        "ndvi": 0.2541,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-04-30",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1288,
-        "lst_day_c": 41.89,
-        "ndvi": 0.2541,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-01",
-        "rainfall_mm": 0.09,
-        "soil_moisture_m3m3": 0.1334,
-        "lst_day_c": null,
-        "ndvi": 0.2541,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-02",
-        "rainfall_mm": 2.23,
-        "soil_moisture_m3m3": 0.1372,
-        "lst_day_c": 41.39,
-        "ndvi": 0.2541,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-03",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1303,
-        "lst_day_c": 41.91,
-        "ndvi": 0.2541,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-04",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1255,
-        "lst_day_c": null,
-        "ndvi": 0.2541,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-05",
-        "rainfall_mm": 0.73,
-        "soil_moisture_m3m3": 0.1278,
-        "lst_day_c": 40.93,
-        "ndvi": 0.2541,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-06",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1689,
-        "lst_day_c": null,
-        "ndvi": 0.2505,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-07",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1668,
-        "lst_day_c": 39.87,
-        "ndvi": 0.2505,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-08",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1733,
-        "lst_day_c": 38.26,
-        "ndvi": 0.2505,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-09",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1701,
-        "lst_day_c": null,
-        "ndvi": 0.2505,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-10",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1614,
-        "lst_day_c": 40.2,
-        "ndvi": 0.2505,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-11",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1415,
-        "lst_day_c": null,
-        "ndvi": 0.2505,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-12",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1371,
-        "lst_day_c": 40.71,
-        "ndvi": 0.2505,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-13",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1416,
-        "lst_day_c": 37.76,
-        "ndvi": 0.2505,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-14",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1385,
-        "lst_day_c": 34.77,
-        "ndvi": 0.2505,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-15",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1325,
-        "lst_day_c": 40.78,
-        "ndvi": 0.2505,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-16",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1226,
-        "lst_day_c": null,
-        "ndvi": 0.2104,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-17",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.133,
-        "lst_day_c": 34.6,
-        "ndvi": 0.2104,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-18",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1391,
-        "lst_day_c": 41.79,
-        "ndvi": 0.2104,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-19",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1362,
-        "lst_day_c": 35.4,
-        "ndvi": 0.2104,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-20",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.122,
-        "lst_day_c": 43.17,
-        "ndvi": 0.2104,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-21",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.107,
-        "lst_day_c": null,
-        "ndvi": 0.2104,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-22",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0943,
-        "lst_day_c": 40.24,
-        "ndvi": 0.2104,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-23",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0858,
-        "lst_day_c": 41.89,
-        "ndvi": 0.2104,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-24",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0856,
-        "lst_day_c": 33.6,
-        "ndvi": 0.2104,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-25",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0903,
-        "lst_day_c": 43.38,
-        "ndvi": 0.2104,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-26",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0971,
-        "lst_day_c": null,
-        "ndvi": 0.2221,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-27",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1063,
-        "lst_day_c": 38.0,
-        "ndvi": 0.2221,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-28",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1022,
-        "lst_day_c": 38.2,
-        "ndvi": 0.2221,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-29",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.101,
-        "lst_day_c": 36.97,
-        "ndvi": 0.2221,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-30",
-        "rainfall_mm": 27.76,
-        "soil_moisture_m3m3": 0.1568,
-        "lst_day_c": 38.67,
-        "ndvi": 0.2221,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-05-31",
-        "rainfall_mm": 0.98,
-        "soil_moisture_m3m3": 0.1934,
-        "lst_day_c": null,
-        "ndvi": 0.2221,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-01",
-        "rainfall_mm": 4.33,
-        "soil_moisture_m3m3": 0.1642,
-        "lst_day_c": 41.07,
-        "ndvi": 0.2221,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-02",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1417,
-        "lst_day_c": 40.39,
-        "ndvi": 0.2221,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-03",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1043,
-        "lst_day_c": 37.46,
-        "ndvi": 0.2221,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-04",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0969,
-        "lst_day_c": 41.54,
-        "ndvi": 0.2221,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-05",
-        "rainfall_mm": 0.85,
-        "soil_moisture_m3m3": 0.0957,
-        "lst_day_c": null,
-        "ndvi": 0.2087,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-06",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0919,
-        "lst_day_c": 41.86,
-        "ndvi": 0.2087,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-07",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0867,
-        "lst_day_c": 41.62,
-        "ndvi": 0.2087,
-        "ndvi_age_days": 0
-      },
-      {
-        "date": "2026-06-08",
-        "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.0869,
-        "lst_day_c": null,
-        "ndvi": 0.2087,
-        "ndvi_age_days": 0
-      },
-      {
         "date": "2026-06-09",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1591,
+        "soil_moisture_m3m3": 0.147,
         "lst_day_c": 36.89,
         "ndvi": 0.2087,
         "ndvi_age_days": 0
@@ -3497,7 +2905,7 @@
       {
         "date": "2026-06-10",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1768,
+        "soil_moisture_m3m3": 0.2221,
         "lst_day_c": null,
         "ndvi": 0.2087,
         "ndvi_age_days": 0
@@ -3505,7 +2913,7 @@
       {
         "date": "2026-06-11",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1645,
+        "soil_moisture_m3m3": 0.2,
         "lst_day_c": 38.24,
         "ndvi": 0.2087,
         "ndvi_age_days": 0
@@ -3513,7 +2921,7 @@
       {
         "date": "2026-06-12",
         "rainfall_mm": 4.25,
-        "soil_moisture_m3m3": 0.154,
+        "soil_moisture_m3m3": 0.185,
         "lst_day_c": 37.38,
         "ndvi": 0.2087,
         "ndvi_age_days": 0
@@ -3521,7 +2929,7 @@
       {
         "date": "2026-06-13",
         "rainfall_mm": 17.83,
-        "soil_moisture_m3m3": 0.2182,
+        "soil_moisture_m3m3": 0.2281,
         "lst_day_c": null,
         "ndvi": 0.2087,
         "ndvi_age_days": 0
@@ -3529,7 +2937,7 @@
       {
         "date": "2026-06-14",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2127,
+        "soil_moisture_m3m3": 0.2176,
         "lst_day_c": 31.66,
         "ndvi": 0.2087,
         "ndvi_age_days": 0
@@ -3537,7 +2945,7 @@
       {
         "date": "2026-06-15",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1852,
+        "soil_moisture_m3m3": 0.2018,
         "lst_day_c": null,
         "ndvi": 0.2569,
         "ndvi_age_days": 0
@@ -3545,7 +2953,7 @@
       {
         "date": "2026-06-16",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1619,
+        "soil_moisture_m3m3": 0.2018,
         "lst_day_c": 35.53,
         "ndvi": 0.2569,
         "ndvi_age_days": 0
@@ -3553,7 +2961,7 @@
       {
         "date": "2026-06-17",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1269,
+        "soil_moisture_m3m3": 0.1499,
         "lst_day_c": null,
         "ndvi": 0.2569,
         "ndvi_age_days": 0
@@ -3561,7 +2969,7 @@
       {
         "date": "2026-06-18",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1597,
+        "soil_moisture_m3m3": 0.1776,
         "lst_day_c": null,
         "ndvi": 0.2569,
         "ndvi_age_days": 0
@@ -3569,7 +2977,7 @@
       {
         "date": "2026-06-19",
         "rainfall_mm": 3.32,
-        "soil_moisture_m3m3": 0.1677,
+        "soil_moisture_m3m3": 0.1535,
         "lst_day_c": 34.88,
         "ndvi": 0.2569,
         "ndvi_age_days": 0
@@ -3577,7 +2985,7 @@
       {
         "date": "2026-06-20",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1317,
+        "soil_moisture_m3m3": 0.1101,
         "lst_day_c": 38.33,
         "ndvi": 0.2569,
         "ndvi_age_days": 0
@@ -3585,7 +2993,7 @@
       {
         "date": "2026-06-21",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1288,
+        "soil_moisture_m3m3": 0.1032,
         "lst_day_c": null,
         "ndvi": 0.2569,
         "ndvi_age_days": 0
@@ -3593,7 +3001,7 @@
       {
         "date": "2026-06-22",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.1297,
+        "soil_moisture_m3m3": 0.1222,
         "lst_day_c": 39.27,
         "ndvi": 0.2569,
         "ndvi_age_days": 0
@@ -3601,7 +3009,7 @@
       {
         "date": "2026-06-23",
         "rainfall_mm": 23.02,
-        "soil_moisture_m3m3": 0.26,
+        "soil_moisture_m3m3": 0.2058,
         "lst_day_c": null,
         "ndvi": 0.2569,
         "ndvi_age_days": 0
@@ -3609,7 +3017,7 @@
       {
         "date": "2026-06-24",
         "rainfall_mm": 12.38,
-        "soil_moisture_m3m3": 0.2473,
+        "soil_moisture_m3m3": 0.2754,
         "lst_day_c": 29.42,
         "ndvi": 0.2569,
         "ndvi_age_days": 0
@@ -3617,7 +3025,7 @@
       {
         "date": "2026-06-25",
         "rainfall_mm": 7.91,
-        "soil_moisture_m3m3": 0.2271,
+        "soil_moisture_m3m3": 0.2476,
         "lst_day_c": null,
         "ndvi": 0.3044,
         "ndvi_age_days": 0
@@ -3625,7 +3033,7 @@
       {
         "date": "2026-06-26",
         "rainfall_mm": 12.01,
-        "soil_moisture_m3m3": 0.2237,
+        "soil_moisture_m3m3": 0.2379,
         "lst_day_c": null,
         "ndvi": 0.3044,
         "ndvi_age_days": 0
@@ -3633,7 +3041,7 @@
       {
         "date": "2026-06-27",
         "rainfall_mm": 7.83,
-        "soil_moisture_m3m3": 0.2323,
+        "soil_moisture_m3m3": 0.2341,
         "lst_day_c": null,
         "ndvi": 0.3044,
         "ndvi_age_days": 0
@@ -3641,7 +3049,7 @@
       {
         "date": "2026-06-28",
         "rainfall_mm": 9.13,
-        "soil_moisture_m3m3": 0.2344,
+        "soil_moisture_m3m3": 0.2486,
         "lst_day_c": null,
         "ndvi": 0.3044,
         "ndvi_age_days": 0
@@ -3649,7 +3057,7 @@
       {
         "date": "2026-06-29",
         "rainfall_mm": 35.34,
-        "soil_moisture_m3m3": 0.2584,
+        "soil_moisture_m3m3": 0.2413,
         "lst_day_c": null,
         "ndvi": 0.3044,
         "ndvi_age_days": 0
@@ -3657,7 +3065,7 @@
       {
         "date": "2026-06-30",
         "rainfall_mm": 14.01,
-        "soil_moisture_m3m3": 0.2551,
+        "soil_moisture_m3m3": 0.2367,
         "lst_day_c": null,
         "ndvi": 0.3044,
         "ndvi_age_days": 0
@@ -3665,7 +3073,7 @@
       {
         "date": "2026-07-01",
         "rainfall_mm": 19.03,
-        "soil_moisture_m3m3": 0.2945,
+        "soil_moisture_m3m3": 0.2654,
         "lst_day_c": null,
         "ndvi": 0.3044,
         "ndvi_age_days": 0
@@ -3673,7 +3081,7 @@
       {
         "date": "2026-07-02",
         "rainfall_mm": 18.71,
-        "soil_moisture_m3m3": 0.3102,
+        "soil_moisture_m3m3": 0.3039,
         "lst_day_c": null,
         "ndvi": 0.3044,
         "ndvi_age_days": 0
@@ -3681,7 +3089,7 @@
       {
         "date": "2026-07-03",
         "rainfall_mm": 21.48,
-        "soil_moisture_m3m3": 0.322,
+        "soil_moisture_m3m3": 0.3379,
         "lst_day_c": null,
         "ndvi": 0.3044,
         "ndvi_age_days": 0
@@ -3689,7 +3097,7 @@
       {
         "date": "2026-07-04",
         "rainfall_mm": 17.9,
-        "soil_moisture_m3m3": 0.3168,
+        "soil_moisture_m3m3": 0.3276,
         "lst_day_c": null,
         "ndvi": 0.3044,
         "ndvi_age_days": 0
@@ -3697,7 +3105,7 @@
       {
         "date": "2026-07-05",
         "rainfall_mm": 21.08,
-        "soil_moisture_m3m3": 0.3201,
+        "soil_moisture_m3m3": 0.3375,
         "lst_day_c": null,
         "ndvi": 0.3046,
         "ndvi_age_days": 0
@@ -3705,7 +3113,7 @@
       {
         "date": "2026-07-06",
         "rainfall_mm": 21.72,
-        "soil_moisture_m3m3": 0.3005,
+        "soil_moisture_m3m3": 0.315,
         "lst_day_c": null,
         "ndvi": 0.3046,
         "ndvi_age_days": 0
@@ -3713,7 +3121,7 @@
       {
         "date": "2026-07-07",
         "rainfall_mm": 10.31,
-        "soil_moisture_m3m3": 0.3171,
+        "soil_moisture_m3m3": 0.3269,
         "lst_day_c": null,
         "ndvi": 0.3046,
         "ndvi_age_days": 0
@@ -3721,7 +3129,7 @@
       {
         "date": "2026-07-08",
         "rainfall_mm": 8.2,
-        "soil_moisture_m3m3": 0.3059,
+        "soil_moisture_m3m3": 0.3294,
         "lst_day_c": null,
         "ndvi": 0.3046,
         "ndvi_age_days": 0
@@ -3729,7 +3137,7 @@
       {
         "date": "2026-07-09",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2945,
+        "soil_moisture_m3m3": 0.3248,
         "lst_day_c": null,
         "ndvi": 0.3046,
         "ndvi_age_days": 0
@@ -3737,7 +3145,7 @@
       {
         "date": "2026-07-10",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2793,
+        "soil_moisture_m3m3": 0.3047,
         "lst_day_c": null,
         "ndvi": 0.3046,
         "ndvi_age_days": 0
@@ -3745,7 +3153,7 @@
       {
         "date": "2026-07-11",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.251,
+        "soil_moisture_m3m3": 0.2729,
         "lst_day_c": null,
         "ndvi": 0.3046,
         "ndvi_age_days": 0
@@ -3753,7 +3161,7 @@
       {
         "date": "2026-07-12",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.237,
+        "soil_moisture_m3m3": 0.2611,
         "lst_day_c": null,
         "ndvi": 0.3046,
         "ndvi_age_days": 0
@@ -3761,7 +3169,7 @@
       {
         "date": "2026-07-13",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2105,
+        "soil_moisture_m3m3": 0.2298,
         "lst_day_c": null,
         "ndvi": 0.3046,
         "ndvi_age_days": 0
@@ -3769,7 +3177,7 @@
       {
         "date": "2026-07-14",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2083,
+        "soil_moisture_m3m3": 0.226,
         "lst_day_c": null,
         "ndvi": 0.3046,
         "ndvi_age_days": 0
@@ -3777,7 +3185,7 @@
       {
         "date": "2026-07-15",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.2164,
+        "soil_moisture_m3m3": 0.2458,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3785,7 +3193,7 @@
       {
         "date": "2026-07-16",
         "rainfall_mm": 12.71,
-        "soil_moisture_m3m3": 0.2695,
+        "soil_moisture_m3m3": 0.2597,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3793,7 +3201,7 @@
       {
         "date": "2026-07-17",
         "rainfall_mm": 24.97,
-        "soil_moisture_m3m3": 0.3377,
+        "soil_moisture_m3m3": 0.3165,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3801,7 +3209,7 @@
       {
         "date": "2026-07-18",
         "rainfall_mm": 0.75,
-        "soil_moisture_m3m3": 0.3549,
+        "soil_moisture_m3m3": 0.3148,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3809,7 +3217,7 @@
       {
         "date": "2026-07-19",
         "rainfall_mm": 16.52,
-        "soil_moisture_m3m3": 0.3387,
+        "soil_moisture_m3m3": 0.3133,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3817,7 +3225,7 @@
       {
         "date": "2026-07-20",
         "rainfall_mm": 26.57,
-        "soil_moisture_m3m3": 0.3684,
+        "soil_moisture_m3m3": 0.3286,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3825,7 +3233,7 @@
       {
         "date": "2026-07-21",
         "rainfall_mm": 54.11,
-        "soil_moisture_m3m3": 0.4114,
+        "soil_moisture_m3m3": 0.3629,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3833,7 +3241,7 @@
       {
         "date": "2026-07-22",
         "rainfall_mm": 28.17,
-        "soil_moisture_m3m3": 0.4036,
+        "soil_moisture_m3m3": 0.3768,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3841,7 +3249,7 @@
       {
         "date": "2026-07-23",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3926,
+        "soil_moisture_m3m3": 0.3686,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3849,7 +3257,7 @@
       {
         "date": "2026-07-24",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3658,
+        "soil_moisture_m3m3": 0.36,
         "lst_day_c": 26.79,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3857,7 +3265,7 @@
       {
         "date": "2026-07-25",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.3558,
+        "soil_moisture_m3m3": 0.3584,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3865,7 +3273,7 @@
       {
         "date": "2026-07-26",
         "rainfall_mm": 1.47,
-        "soil_moisture_m3m3": 0.357,
+        "soil_moisture_m3m3": 0.3634,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3873,7 +3281,7 @@
       {
         "date": "2026-07-27",
         "rainfall_mm": 41.89,
-        "soil_moisture_m3m3": 0.3797,
+        "soil_moisture_m3m3": 0.3719,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3881,7 +3289,7 @@
       {
         "date": "2026-07-28",
         "rainfall_mm": 68.09,
-        "soil_moisture_m3m3": 0.4059,
+        "soil_moisture_m3m3": 0.387,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3889,7 +3297,7 @@
       {
         "date": "2026-07-29",
         "rainfall_mm": 37.01,
-        "soil_moisture_m3m3": 0.4378,
+        "soil_moisture_m3m3": 0.4347,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3897,7 +3305,7 @@
       {
         "date": "2026-07-30",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4241,
+        "soil_moisture_m3m3": 0.4322,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3905,7 +3313,7 @@
       {
         "date": "2026-07-31",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4202,
+        "soil_moisture_m3m3": 0.43,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3913,7 +3321,7 @@
       {
         "date": "2026-08-01",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4103,
+        "soil_moisture_m3m3": 0.4192,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3921,7 +3329,7 @@
       {
         "date": "2026-08-02",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4048,
+        "soil_moisture_m3m3": 0.4183,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3929,7 +3337,7 @@
       {
         "date": "2026-08-03",
         "rainfall_mm": 6.11,
-        "soil_moisture_m3m3": 0.3982,
+        "soil_moisture_m3m3": 0.4114,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -3937,7 +3345,7 @@
       {
         "date": "2026-08-04",
         "rainfall_mm": 23.34,
-        "soil_moisture_m3m3": 0.4165,
+        "soil_moisture_m3m3": 0.4238,
         "lst_day_c": null,
         "ndvi": 0.4438,
         "ndvi_age_days": 0
@@ -3945,7 +3353,7 @@
       {
         "date": "2026-08-05",
         "rainfall_mm": 6.43,
-        "soil_moisture_m3m3": 0.4104,
+        "soil_moisture_m3m3": 0.4144,
         "lst_day_c": null,
         "ndvi": 0.4438,
         "ndvi_age_days": 0
@@ -3953,7 +3361,7 @@
       {
         "date": "2026-08-06",
         "rainfall_mm": 10.13,
-        "soil_moisture_m3m3": 0.4047,
+        "soil_moisture_m3m3": 0.4258,
         "lst_day_c": null,
         "ndvi": 0.4438,
         "ndvi_age_days": 0
@@ -3961,7 +3369,7 @@
       {
         "date": "2026-08-07",
         "rainfall_mm": 8.24,
-        "soil_moisture_m3m3": 0.4184,
+        "soil_moisture_m3m3": 0.4344,
         "lst_day_c": null,
         "ndvi": 0.4438,
         "ndvi_age_days": 0
@@ -3969,7 +3377,7 @@
       {
         "date": "2026-08-08",
         "rainfall_mm": 14.22,
-        "soil_moisture_m3m3": 0.4326,
+        "soil_moisture_m3m3": 0.4435,
         "lst_day_c": null,
         "ndvi": 0.4438,
         "ndvi_age_days": 0
@@ -3977,7 +3385,7 @@
       {
         "date": "2026-08-09",
         "rainfall_mm": 10.01,
-        "soil_moisture_m3m3": 0.4269,
+        "soil_moisture_m3m3": 0.4452,
         "lst_day_c": null,
         "ndvi": 0.4438,
         "ndvi_age_days": 0
@@ -3985,7 +3393,7 @@
       {
         "date": "2026-08-10",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4283,
+        "soil_moisture_m3m3": 0.4446,
         "lst_day_c": null,
         "ndvi": 0.4438,
         "ndvi_age_days": 0
@@ -3993,7 +3401,7 @@
       {
         "date": "2026-08-11",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4233,
+        "soil_moisture_m3m3": 0.4468,
         "lst_day_c": null,
         "ndvi": 0.4438,
         "ndvi_age_days": 0
@@ -4001,7 +3409,7 @@
       {
         "date": "2026-08-12",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4146,
+        "soil_moisture_m3m3": 0.4472,
         "lst_day_c": null,
         "ndvi": 0.4438,
         "ndvi_age_days": 0
@@ -4009,7 +3417,7 @@
       {
         "date": "2026-08-13",
         "rainfall_mm": 8.23,
-        "soil_moisture_m3m3": 0.403,
+        "soil_moisture_m3m3": 0.4391,
         "lst_day_c": null,
         "ndvi": 0.4438,
         "ndvi_age_days": 0
@@ -4017,7 +3425,7 @@
       {
         "date": "2026-08-14",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4291,
+        "soil_moisture_m3m3": 0.4503,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4025,7 +3433,7 @@
       {
         "date": "2026-08-15",
         "rainfall_mm": 19.64,
-        "soil_moisture_m3m3": 0.437,
+        "soil_moisture_m3m3": 0.4477,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4033,7 +3441,7 @@
       {
         "date": "2026-08-16",
         "rainfall_mm": 20.43,
-        "soil_moisture_m3m3": 0.4305,
+        "soil_moisture_m3m3": 0.4393,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4041,7 +3449,7 @@
       {
         "date": "2026-08-17",
         "rainfall_mm": 12.8,
-        "soil_moisture_m3m3": 0.4265,
+        "soil_moisture_m3m3": 0.4361,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4049,7 +3457,7 @@
       {
         "date": "2026-08-18",
         "rainfall_mm": 2.2,
-        "soil_moisture_m3m3": 0.4244,
+        "soil_moisture_m3m3": 0.4401,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4057,7 +3465,7 @@
       {
         "date": "2026-08-19",
         "rainfall_mm": 31.34,
-        "soil_moisture_m3m3": 0.4334,
+        "soil_moisture_m3m3": 0.4464,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4065,7 +3473,7 @@
       {
         "date": "2026-08-20",
         "rainfall_mm": 1.79,
-        "soil_moisture_m3m3": 0.4118,
+        "soil_moisture_m3m3": 0.4331,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4073,7 +3481,7 @@
       {
         "date": "2026-08-21",
         "rainfall_mm": 23.85,
-        "soil_moisture_m3m3": 0.4235,
+        "soil_moisture_m3m3": 0.4454,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4081,7 +3489,7 @@
       {
         "date": "2026-08-22",
         "rainfall_mm": 4.13,
-        "soil_moisture_m3m3": 0.4354,
+        "soil_moisture_m3m3": 0.4541,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4089,7 +3497,7 @@
       {
         "date": "2026-08-23",
         "rainfall_mm": 20.26,
-        "soil_moisture_m3m3": 0.438,
+        "soil_moisture_m3m3": 0.4566,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4097,7 +3505,7 @@
       {
         "date": "2026-08-24",
         "rainfall_mm": 13.23,
-        "soil_moisture_m3m3": 0.4404,
+        "soil_moisture_m3m3": 0.4595,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4105,7 +3513,7 @@
       {
         "date": "2026-08-25",
         "rainfall_mm": 7.83,
-        "soil_moisture_m3m3": 0.4284,
+        "soil_moisture_m3m3": 0.4523,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4113,7 +3521,7 @@
       {
         "date": "2026-08-26",
         "rainfall_mm": 1.98,
-        "soil_moisture_m3m3": 0.421,
+        "soil_moisture_m3m3": 0.4531,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4121,7 +3529,7 @@
       {
         "date": "2026-08-27",
         "rainfall_mm": 3.07,
-        "soil_moisture_m3m3": 0.4244,
+        "soil_moisture_m3m3": 0.4554,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4129,7 +3537,7 @@
       {
         "date": "2026-08-28",
         "rainfall_mm": 2.61,
-        "soil_moisture_m3m3": 0.4298,
+        "soil_moisture_m3m3": 0.4493,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4137,7 +3545,7 @@
       {
         "date": "2026-08-29",
         "rainfall_mm": 22.16,
-        "soil_moisture_m3m3": 0.445,
+        "soil_moisture_m3m3": 0.4671,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4145,7 +3553,7 @@
       {
         "date": "2026-08-30",
         "rainfall_mm": 0.8,
-        "soil_moisture_m3m3": 0.4394,
+        "soil_moisture_m3m3": 0.4719,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
@@ -4153,135 +3561,135 @@
       {
         "date": "2026-08-31",
         "rainfall_mm": 0.51,
-        "soil_moisture_m3m3": 0.4328,
+        "soil_moisture_m3m3": 0.4666,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
       },
       {
         "date": "2026-09-01",
-        "rainfall_mm": 1.02,
-        "soil_moisture_m3m3": 0.4263,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4536,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
       },
       {
         "date": "2026-09-02",
-        "rainfall_mm": 14.25,
-        "soil_moisture_m3m3": 0.454,
+        "rainfall_mm": 11.96,
+        "soil_moisture_m3m3": 0.4673,
         "lst_day_c": null,
         "ndvi": null,
         "ndvi_age_days": null
       },
       {
         "date": "2026-09-03",
-        "rainfall_mm": 12.11,
-        "soil_moisture_m3m3": 0.4544,
+        "rainfall_mm": 17.94,
+        "soil_moisture_m3m3": 0.4762,
         "lst_day_c": null,
         "ndvi": 0.5746,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-04",
-        "rainfall_mm": 3.79,
-        "soil_moisture_m3m3": 0.4471,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4778,
         "lst_day_c": null,
         "ndvi": 0.5746,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-05",
-        "rainfall_mm": 13.37,
-        "soil_moisture_m3m3": 0.4503,
+        "rainfall_mm": 8.58,
+        "soil_moisture_m3m3": 0.4725,
         "lst_day_c": null,
         "ndvi": 0.5746,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-06",
-        "rainfall_mm": 0.78,
-        "soil_moisture_m3m3": 0.4401,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.471,
         "lst_day_c": null,
         "ndvi": 0.5746,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-07",
-        "rainfall_mm": 0.22,
-        "soil_moisture_m3m3": 0.4271,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4659,
         "lst_day_c": 27.26,
         "ndvi": 0.5746,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-08",
-        "rainfall_mm": 3.2,
-        "soil_moisture_m3m3": 0.4297,
-        "lst_day_c": null,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4589,
+        "lst_day_c": 26.04,
         "ndvi": 0.5746,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-09",
-        "rainfall_mm": 1.55,
-        "soil_moisture_m3m3": 0.4245,
+        "rainfall_mm": 4.71,
+        "soil_moisture_m3m3": 0.4505,
         "lst_day_c": null,
         "ndvi": 0.5746,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-10",
-        "rainfall_mm": 0.11,
-        "soil_moisture_m3m3": 0.414,
+        "rainfall_mm": 4.39,
+        "soil_moisture_m3m3": 0.4429,
         "lst_day_c": null,
         "ndvi": 0.5746,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-11",
-        "rainfall_mm": 4.44,
-        "soil_moisture_m3m3": 0.4299,
+        "rainfall_mm": 13.71,
+        "soil_moisture_m3m3": 0.4752,
         "lst_day_c": null,
         "ndvi": 0.5746,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-12",
-        "rainfall_mm": 18.21,
-        "soil_moisture_m3m3": 0.4522,
+        "rainfall_mm": 35.15,
+        "soil_moisture_m3m3": 0.4856,
         "lst_day_c": null,
         "ndvi": 0.5746,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-13",
-        "rainfall_mm": 2.93,
-        "soil_moisture_m3m3": 0.4512,
+        "rainfall_mm": 6.44,
+        "soil_moisture_m3m3": 0.4895,
         "lst_day_c": null,
         "ndvi": 0.6822,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-14",
-        "rainfall_mm": 3.99,
-        "soil_moisture_m3m3": 0.4471,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4875,
         "lst_day_c": null,
         "ndvi": 0.6822,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-15",
-        "rainfall_mm": 0.57,
-        "soil_moisture_m3m3": 0.4372,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4825,
         "lst_day_c": 24.5,
         "ndvi": 0.6822,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-16",
-        "rainfall_mm": 0.51,
-        "soil_moisture_m3m3": 0.4234,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4759,
         "lst_day_c": null,
         "ndvi": 0.6822,
         "ndvi_age_days": 0
@@ -4289,49 +3697,641 @@
       {
         "date": "2026-09-17",
         "rainfall_mm": 0.0,
-        "soil_moisture_m3m3": 0.4127,
-        "lst_day_c": null,
+        "soil_moisture_m3m3": 0.4665,
+        "lst_day_c": 29.08,
         "ndvi": 0.6822,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-18",
-        "rainfall_mm": 30.52,
-        "soil_moisture_m3m3": 0.4397,
+        "rainfall_mm": 22.34,
+        "soil_moisture_m3m3": 0.4733,
         "lst_day_c": 27.35,
         "ndvi": 0.6822,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-19",
-        "rainfall_mm": 0.81,
-        "soil_moisture_m3m3": 0.4486,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4762,
         "lst_day_c": 26.36,
         "ndvi": 0.6822,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-20",
-        "rainfall_mm": 1.64,
-        "soil_moisture_m3m3": null,
+        "rainfall_mm": 2.7,
+        "soil_moisture_m3m3": 0.4741,
         "lst_day_c": 27.72,
         "ndvi": 0.6822,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-21",
-        "rainfall_mm": 1.42,
-        "soil_moisture_m3m3": null,
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4733,
         "lst_day_c": null,
         "ndvi": 0.6822,
         "ndvi_age_days": 0
       },
       {
         "date": "2026-09-22",
+        "rainfall_mm": 12.14,
+        "soil_moisture_m3m3": 0.4707,
+        "lst_day_c": 26.96,
+        "ndvi": 0.6822,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-23",
+        "rainfall_mm": 14.49,
+        "soil_moisture_m3m3": 0.4746,
+        "lst_day_c": null,
+        "ndvi": 0.6928,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-24",
+        "rainfall_mm": 21.42,
+        "soil_moisture_m3m3": 0.4744,
+        "lst_day_c": null,
+        "ndvi": 0.6928,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-25",
+        "rainfall_mm": 33.72,
+        "soil_moisture_m3m3": 0.4797,
+        "lst_day_c": null,
+        "ndvi": 0.6928,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-26",
+        "rainfall_mm": 7.48,
+        "soil_moisture_m3m3": 0.4644,
+        "lst_day_c": null,
+        "ndvi": 0.6928,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-27",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4555,
+        "lst_day_c": 26.08,
+        "ndvi": 0.6928,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-28",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4494,
+        "lst_day_c": 27.24,
+        "ndvi": 0.6928,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-29",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4399,
+        "lst_day_c": 26.79,
+        "ndvi": 0.6928,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-09-30",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4329,
+        "lst_day_c": 27.84,
+        "ndvi": 0.6928,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-01",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4261,
+        "lst_day_c": null,
+        "ndvi": 0.6928,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-02",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4205,
+        "lst_day_c": 28.16,
+        "ndvi": 0.6928,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-03",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4203,
+        "lst_day_c": 27.24,
+        "ndvi": 0.7046,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-04",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4141,
+        "lst_day_c": 27.01,
+        "ndvi": 0.7046,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-05",
+        "rainfall_mm": 0.09,
+        "soil_moisture_m3m3": 0.4191,
+        "lst_day_c": 27.11,
+        "ndvi": 0.7046,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-06",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4255,
+        "lst_day_c": null,
+        "ndvi": 0.7046,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-07",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4243,
+        "lst_day_c": 26.96,
+        "ndvi": 0.7046,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-08",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4127,
+        "lst_day_c": 28.32,
+        "ndvi": 0.7046,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-09",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.4032,
+        "lst_day_c": 26.66,
+        "ndvi": 0.7046,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-10",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.401,
+        "lst_day_c": 28.71,
+        "ndvi": 0.7046,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-11",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3967,
+        "lst_day_c": null,
+        "ndvi": 0.7046,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-12",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3897,
+        "lst_day_c": 27.79,
+        "ndvi": 0.7046,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-13",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3871,
+        "lst_day_c": 28.12,
+        "ndvi": 0.7099,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-14",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3884,
+        "lst_day_c": 25.3,
+        "ndvi": 0.7099,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-15",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3869,
+        "lst_day_c": 28.01,
+        "ndvi": 0.7099,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-16",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3822,
+        "lst_day_c": 26.96,
+        "ndvi": 0.7099,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-17",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3784,
+        "lst_day_c": 24.48,
+        "ndvi": 0.7099,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-18",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3813,
+        "lst_day_c": null,
+        "ndvi": 0.7099,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-19",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3792,
+        "lst_day_c": null,
+        "ndvi": 0.7099,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-20",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3682,
+        "lst_day_c": 27.81,
+        "ndvi": 0.7099,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-21",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3685,
+        "lst_day_c": null,
+        "ndvi": 0.7099,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-22",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3639,
+        "lst_day_c": 26.04,
+        "ndvi": 0.7099,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-23",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.356,
+        "lst_day_c": null,
+        "ndvi": 0.6589,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-24",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3553,
+        "lst_day_c": 24.12,
+        "ndvi": 0.6589,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-25",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3595,
+        "lst_day_c": 25.94,
+        "ndvi": 0.6589,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-26",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3564,
+        "lst_day_c": 26.0,
+        "ndvi": 0.6589,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-27",
+        "rainfall_mm": 0.27,
+        "soil_moisture_m3m3": 0.3502,
+        "lst_day_c": 25.41,
+        "ndvi": 0.6589,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-28",
+        "rainfall_mm": 4.06,
+        "soil_moisture_m3m3": 0.3586,
+        "lst_day_c": null,
+        "ndvi": 0.6589,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-29",
+        "rainfall_mm": 0.06,
+        "soil_moisture_m3m3": 0.3679,
+        "lst_day_c": null,
+        "ndvi": 0.6589,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-30",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3622,
+        "lst_day_c": 25.32,
+        "ndvi": 0.6589,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-10-31",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3617,
+        "lst_day_c": 24.23,
+        "ndvi": 0.6589,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-01",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3513,
+        "lst_day_c": 25.24,
+        "ndvi": 0.6589,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-02",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3467,
+        "lst_day_c": 26.72,
+        "ndvi": 0.6401,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-03",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3398,
+        "lst_day_c": 21.76,
+        "ndvi": 0.6401,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-04",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3373,
+        "lst_day_c": 23.72,
+        "ndvi": 0.6401,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-05",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.333,
+        "lst_day_c": null,
+        "ndvi": 0.6401,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-06",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3291,
+        "lst_day_c": 23.96,
+        "ndvi": 0.6401,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-07",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3274,
+        "lst_day_c": 25.67,
+        "ndvi": 0.6401,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-08",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3268,
+        "lst_day_c": 21.57,
+        "ndvi": 0.6401,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-09",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.325,
+        "lst_day_c": 24.76,
+        "ndvi": 0.6401,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-10",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3292,
+        "lst_day_c": 25.07,
+        "ndvi": 0.6401,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-11",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3224,
+        "lst_day_c": 22.04,
+        "ndvi": 0.6401,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-12",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3192,
+        "lst_day_c": 24.56,
+        "ndvi": 0.5832,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-13",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3207,
+        "lst_day_c": null,
+        "ndvi": 0.5832,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-14",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.317,
+        "lst_day_c": 24.34,
+        "ndvi": 0.5832,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-15",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.313,
+        "lst_day_c": 24.27,
+        "ndvi": 0.5832,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-16",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3092,
+        "lst_day_c": null,
+        "ndvi": 0.5832,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-17",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3007,
+        "lst_day_c": 24.07,
+        "ndvi": 0.5832,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-18",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3097,
+        "lst_day_c": null,
+        "ndvi": 0.5832,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-19",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3009,
+        "lst_day_c": 21.76,
+        "ndvi": 0.5832,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-20",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2973,
+        "lst_day_c": null,
+        "ndvi": 0.5832,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-21",
+        "rainfall_mm": 0.16,
+        "soil_moisture_m3m3": 0.3049,
+        "lst_day_c": null,
+        "ndvi": 0.5832,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-22",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3062,
+        "lst_day_c": 23.16,
+        "ndvi": 0.512,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-23",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.3038,
+        "lst_day_c": null,
+        "ndvi": 0.512,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-24",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2981,
+        "lst_day_c": 23.75,
+        "ndvi": 0.512,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-25",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2897,
+        "lst_day_c": 23.66,
+        "ndvi": 0.512,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-26",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2953,
+        "lst_day_c": null,
+        "ndvi": 0.512,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-27",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2912,
+        "lst_day_c": 22.55,
+        "ndvi": 0.512,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-28",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2862,
+        "lst_day_c": null,
+        "ndvi": 0.512,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-29",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2869,
+        "lst_day_c": 20.7,
+        "ndvi": 0.512,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-11-30",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.284,
+        "lst_day_c": 22.22,
+        "ndvi": 0.512,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-01",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2815,
+        "lst_day_c": null,
+        "ndvi": 0.512,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-02",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2791,
+        "lst_day_c": null,
+        "ndvi": 0.4865,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-03",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": 0.2796,
+        "lst_day_c": null,
+        "ndvi": 0.4865,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-04",
         "rainfall_mm": 0.0,
         "soil_moisture_m3m3": null,
         "lst_day_c": null,
-        "ndvi": 0.6822,
+        "ndvi": 0.4865,
+        "ndvi_age_days": 0
+      },
+      {
+        "date": "2026-12-05",
+        "rainfall_mm": 0.0,
+        "soil_moisture_m3m3": null,
+        "lst_day_c": null,
+        "ndvi": 0.4865,
         "ndvi_age_days": 0
       }
     ]
