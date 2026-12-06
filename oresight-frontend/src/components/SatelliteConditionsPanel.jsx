@@ -246,7 +246,7 @@ export default function SatelliteConditionsPanel({ site }) {
             </div>
             <div style={{ height: 130 }}>
               <ResponsiveContainer width="100%" height="100%">
-                <BarChart data={siteSeries} margin={{ top: 5, right: 5, left: -20, bottom: 0 }}>
+                <BarChart data={siteSeries} margin={{ top: 5, right: 8, left: 0, bottom: 0 }}>
                   <CartesianGrid stroke="hsl(var(--border))" strokeDasharray="3 3" vertical={false} />
                   <XAxis
                     dataKey="date"
@@ -293,7 +293,7 @@ export default function SatelliteConditionsPanel({ site }) {
             </div>
             <div style={{ height: 130 }}>
               <ResponsiveContainer width="100%" height="100%">
-                <LineChart data={siteSeries} margin={{ top: 5, right: 5, left: -15, bottom: 0 }}>
+                <LineChart data={siteSeries} margin={{ top: 5, right: 8, left: 0, bottom: 0 }}>
                   <CartesianGrid stroke="hsl(var(--border))" strokeDasharray="3 3" vertical={false} />
                   <XAxis
                     dataKey="date"
@@ -309,6 +309,7 @@ export default function SatelliteConditionsPanel({ site }) {
                     tickLine={false}
                     width={32}
                     domain={['auto', 'auto']}
+                    tickFormatter={(v) => Number(v).toFixed(2)}
                   />
                   <Tooltip
                     content={
@@ -348,7 +349,7 @@ export default function SatelliteConditionsPanel({ site }) {
             </div>
             <div style={{ height: 130 }}>
               <ResponsiveContainer width="100%" height="100%">
-                <LineChart data={siteSeries} margin={{ top: 5, right: 5, left: -15, bottom: 0 }}>
+                <LineChart data={siteSeries} margin={{ top: 5, right: 8, left: 0, bottom: 0 }}>
                   <CartesianGrid stroke="hsl(var(--border))" strokeDasharray="3 3" vertical={false} />
                   <XAxis
                     dataKey="date"
@@ -364,6 +365,7 @@ export default function SatelliteConditionsPanel({ site }) {
                     tickLine={false}
                     width={32}
                     domain={['auto', 'auto']}
+                    tickFormatter={(v) => Number(v).toFixed(1).replace(/\.0$/, '')}
                   />
                   <Tooltip
                     content={
@@ -403,7 +405,7 @@ export default function SatelliteConditionsPanel({ site }) {
             </div>
             <div style={{ height: 130 }}>
               <ResponsiveContainer width="100%" height="100%">
-                <LineChart data={siteSeries} margin={{ top: 5, right: 5, left: -15, bottom: 0 }}>
+                <LineChart data={siteSeries} margin={{ top: 5, right: 8, left: 0, bottom: 0 }}>
                   <CartesianGrid stroke="hsl(var(--border))" strokeDasharray="3 3" vertical={false} />
                   <XAxis
                     dataKey="date"
