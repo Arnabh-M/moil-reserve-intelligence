@@ -22,6 +22,23 @@ const NODE_WIDTH = 168;
 const NODE_HEIGHT = 44;
 const COLUMN_GAP = 90;
 const ROW_GAP = 20;
+// Label wrapping estimate for stacking nodes in one column: 11px semibold text in a 168px node
+// (148px inside the padding) fits about 24 characters per line, ~16px per line plus padding/border.
+const LABEL_CHARS_PER_LINE = 24;
+const LABEL_LINE_HEIGHT = 16;
+const NODE_CHROME_HEIGHT = 22;
+
+function estimateNodeHeight(label) {
+  let lines = 1;
+  let current = 0;
+  String(label ?? '').split(/\s+/).filter(Boolean).forEach((word) => {
+    if (current === 0) current = word.length;
+    else if (current + 1 + word.length <= LABEL_CHARS_PER_LINE) current += 1 + word.length;
+    else { lines += 1; current = word.length; }
+    while (current > LABEL_CHARS_PER_LINE) { lines += 1; current -= LABEL_CHARS_PER_LINE; }
+  });
+  return Math.max(NODE_HEIGHT, NODE_CHROME_HEIGHT + lines * LABEL_LINE_HEIGHT);
+}
 
 /**
  * Assigns each node a {depth, row} position via BFS from the graph's root
@@ -79,14 +96,16 @@ function layoutNodes(nodes, edges, rootId) {
     byDepth.get(d).push(n.id);
   });
 
+  // Stack each column by the nodes' estimated rendered heights: a long label wraps onto several
+  // lines, and a fixed row pitch made such a node overlap the one below it.
   const positions = new Map();
   byDepth.forEach((idsAtDepth, d) => {
-    const columnHeight = idsAtDepth.length * (NODE_HEIGHT + ROW_GAP) - ROW_GAP;
+    const heights = idsAtDepth.map((id) => estimateNodeHeight(byId.get(id)?.label));
+    const columnHeight = heights.reduce((sum, h) => sum + h, 0) + ROW_GAP * (idsAtDepth.length - 1);
+    let y = -columnHeight / 2;
     idsAtDepth.forEach((id, i) => {
-      positions.set(id, {
-        x: d * (NODE_WIDTH + COLUMN_GAP),
-        y: i * (NODE_HEIGHT + ROW_GAP) - columnHeight / 2,
-      });
+      positions.set(id, { x: d * (NODE_WIDTH + COLUMN_GAP), y });
+      y += heights[i] + ROW_GAP;
     });
   });
 
