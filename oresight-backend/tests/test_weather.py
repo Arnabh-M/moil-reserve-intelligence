@@ -8,6 +8,8 @@ from __future__ import annotations
 
 from unittest.mock import MagicMock, patch
 
+import httpx
+
 import pytest
 from fastapi.testclient import TestClient
 from shapely.geometry import Point
@@ -339,3 +341,61 @@ def test_forecast_weather_endpoint_success(mock_to_shape, mock_fetch):
             assert data["forecast"][0]["weather_description"] == "Slight rain showers"
     finally:
         app.dependency_overrides.pop(get_db, None)
+
+
+# ---------------------------------------------------------------------------
+# Caching / rate-limit resilience (Open-Meteo 429s on shared Render IPs)
+# ---------------------------------------------------------------------------
+def _ok_current_response():
+    resp = MagicMock()
+    resp.raise_for_status.return_value = None
+    resp.json.return_value = {
+        "current": {"time": "2026-12-06T10:00", "temperature_2m": 24.0, "relative_humidity_2m": 50,
+                    "precipitation": 0.0, "rain": 0.0, "wind_speed_10m": 5.0, "wind_direction_10m": 90,
+                    "weather_code": 1}
+    }
+    return resp
+
+
+def _status_error(code):
+    response = MagicMock(status_code=code, text="err")
+    return httpx.HTTPStatusError("err", request=MagicMock(), response=response)
+
+
+@patch("httpx.Client.get")
+def test_current_weather_is_cached(mock_get):
+    mock_get.return_value = _ok_current_response()
+    first = fetch_current_weather(21.87, 80.23)
+    second = fetch_current_weather(21.87, 80.23)
+    assert mock_get.call_count == 1
+    assert first == second
+
+
+@patch("httpx.Client.get")
+def test_upstream_429_serves_last_real_response_and_cools_down(mock_get, monkeypatch):
+    from app.services import weather_service
+
+    mock_get.return_value = _ok_current_response()
+    good = fetch_current_weather(21.87, 80.23)
+    # expire the fresh window, then make the upstream rate-limit us
+    monkeypatch.setitem(weather_service.FRESH_SECONDS, "current", 0)
+    failing = MagicMock()
+    failing.raise_for_status.side_effect = _status_error(429)
+    mock_get.return_value = failing
+    assert fetch_current_weather(21.87, 80.23) == good  # stale but real, with its own timestamp
+    calls = mock_get.call_count
+    assert fetch_current_weather(21.87, 80.23) == good  # cooling down: upstream not called again
+    assert mock_get.call_count == calls
+
+
+@patch("httpx.Client.get")
+def test_upstream_429_without_cache_still_raises(mock_get):
+    failing = MagicMock()
+    failing.raise_for_status.side_effect = _status_error(429)
+    mock_get.return_value = failing
+    with pytest.raises(WeatherServiceError):
+        fetch_current_weather(10.0, 10.0)
+    with pytest.raises(WeatherServiceError) as exc:  # cooldown: no upstream call, explicit 503
+        fetch_current_weather(10.0, 10.0)
+    assert exc.value.status_code == 503
+    assert mock_get.call_count == 1

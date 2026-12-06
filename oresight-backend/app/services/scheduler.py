@@ -2,6 +2,9 @@
 
 - `ingest_satellite_data` (every 6h): STILL a stub — becomes the Google
   Earth Engine ingestion job.
+- `refresh_demo_dates` (daily, plus once shortly after startup; only when
+  DEMO_AUTO_REFRESH=true): shifts the demo timeline so it ends yesterday —
+  see app/services/demo_refresh.py.
 - `run_watcher` (every 5min): LIVE — runs `WatcherAgent.check_for_changes()`
   to detect new equipment/production risks and mirror them into Postgres +
   Neo4j. Wrapped so any failure inside the agent is logged and recorded as a
@@ -15,7 +18,7 @@ scheduler or duplicates its jobs.
 """
 
 import logging
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Any
 
 from apscheduler.events import EVENT_JOB_ERROR, EVENT_JOB_EXECUTED, JobExecutionEvent
@@ -130,6 +133,27 @@ def start_scheduler() -> None:
         id="run_watcher",
         replace_existing=True,
     )
+    from app.config import get_settings
+
+    settings = get_settings()
+    if settings.DEMO_AUTO_REFRESH:
+        from app.services.demo_refresh import scheduled_refresh
+
+        # Daily slot, but the FIRST run is a catch-up shortly after startup: on Render's free tier the
+        # instance sleeps when idle, so the daily slot is often missed; whoever wakes it gets fresh data.
+        scheduler.add_job(
+            scheduled_refresh,
+            trigger="cron",
+            hour=settings.DEMO_REFRESH_HOUR_UTC,
+            minute=settings.DEMO_REFRESH_MINUTE_UTC,
+            id="refresh_demo_dates",
+            replace_existing=True,
+            coalesce=True,
+            max_instances=1,
+            misfire_grace_time=6 * 3600,
+            next_run_time=datetime.now(timezone.utc)
+            + timedelta(seconds=settings.DEMO_REFRESH_STARTUP_DELAY_SECONDS),
+        )
     scheduler.add_listener(_record_job_event, EVENT_JOB_EXECUTED | EVENT_JOB_ERROR)
 
     scheduler.start()

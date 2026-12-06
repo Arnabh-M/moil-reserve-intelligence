@@ -21,12 +21,34 @@ function contractError(status, body) {
   return error;
 }
 
+// Reads ride out short outages instead of failing the view: a free-tier backend waking up, or its
+// database reconnecting, answers 502/503/504 (or drops the connection) for a few seconds. Only GETs
+// are retried; writes are never repeated automatically.
+const RETRY_DELAYS_MS = [2000, 4000, 8000, 15000];
+const RETRYABLE_STATUS = new Set([502, 503, 504]);
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
 async function request(path, options = {}) {
-  const response = await fetch(`${baseUrl}${path}`, { credentials: 'include', ...options });
-  let body = null;
-  try { body = await response.json(); } catch { /* empty error response */ }
-  if (!response.ok) throw contractError(response.status, body);
-  return body;
+  const isRead = !options.method || options.method.toUpperCase() === 'GET';
+  for (let attempt = 0; ; attempt += 1) {
+    const canRetry = isRead && attempt < RETRY_DELAYS_MS.length;
+    let response;
+    try {
+      response = await fetch(`${baseUrl}${path}`, { credentials: 'include', ...options });
+    } catch (networkError) {
+      if (!canRetry) throw networkError;
+      await sleep(RETRY_DELAYS_MS[attempt]);
+      continue;
+    }
+    if (canRetry && RETRYABLE_STATUS.has(response.status)) {
+      await sleep(RETRY_DELAYS_MS[attempt]);
+      continue;
+    }
+    let body = null;
+    try { body = await response.json(); } catch { /* empty error response */ }
+    if (!response.ok) throw contractError(response.status, body);
+    return body;
+  }
 }
 
 const query = (params) => {

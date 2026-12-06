@@ -51,6 +51,17 @@ class Settings(BaseSettings):
     EQUIPMENT_FLAP_WINDOW_HOURS: int = 24
     EQUIPMENT_FLAP_THRESHOLD: int = 4
 
+    # Keep the demo timeline current (app/services/demo_refresh.py). OFF by default so local dev and the
+    # test suite never re-date a database on their own; set DEMO_AUTO_REFRESH=true on the deployed API.
+    DEMO_AUTO_REFRESH: bool = False
+    DEMO_REFRESH_HOUR_UTC: int = 0
+    DEMO_REFRESH_MINUTE_UTC: int = 5
+    # Delay before the startup catch-up run, so a cold start serves its first request before writing.
+    DEMO_REFRESH_STARTUP_DELAY_SECONDS: int = 45
+
+    # Shared secret for state-changing /admin routes (header X-Admin-Token). Empty = those routes are off.
+    ADMIN_TOKEN: str = ""
+
     CORS_ORIGINS: list[str] = [
         "http://localhost:5173",
         "http://localhost:3000",

@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { BrowserRouter, Link, NavLink, Navigate, Route, Routes, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { Activity, AlertCircle, AlertTriangle, ArrowDownRight, ArrowUpRight, BarChart3, Bell, Check, ChevronRight, CircleHelp, ClipboardList, Database, Download, FileText, Gauge, GitBranch, Globe, Home, Info, Layers3, MapPin, Loader2, Map as MapIcon, Menu, Moon, Plus, RefreshCw, RotateCcw, Search, Settings as SettingsIcon, ShieldCheck, SlidersHorizontal, Sun, Trash2, Truck, X, Zap } from 'lucide-react';
 import { Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis, AreaChart, Area, BarChart, Bar, CartesianGrid } from 'recharts';
@@ -63,13 +63,39 @@ function simulatorPathForRisk(risk, durationDays = 7) {
 const dateLabel = (date) => new Date(date).toLocaleDateString('en-IN', { day: '2-digit', month: 'short' });
 const timeLabel = (date) => new Date(date).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
 
+// Views stay current without a manual reload: while the tab is visible each view re-fetches every
+// 5 minutes, and immediately when the user comes back to a tab whose data is over a minute old. These
+// background refreshes are silent: no skeleton, and a failed refresh keeps the data already on screen
+// (a successful one also clears an earlier error, so a view recovers on its own).
+const VIEW_REFRESH_MS = 5 * 60 * 1000;
+const VIEW_STALE_ON_RETURN_MS = 60 * 1000;
 function useAsync(load, deps = []) {
   const [state, setState] = useState({ loading: true, error: null, data: null });
+  const loadRef = useRef(load);
+  loadRef.current = load;
+  const loadedAtRef = useRef(0);
   const run = () => {
     setState((current) => ({ ...current, loading: true, error: null }));
-    load().then((data) => setState({ loading: false, error: null, data })).catch((error) => setState({ loading: false, error, data: null }));
+    load().then((data) => { loadedAtRef.current = Date.now(); setState({ loading: false, error: null, data }); }).catch((error) => setState({ loading: false, error, data: null }));
   };
-  useEffect(() => { let active = true; setState({ loading: true, error: null, data: null }); load().then((data) => active && setState({ loading: false, error: null, data })).catch((error) => active && setState({ loading: false, error, data: null })); return () => { active = false; }; }, deps);
+  useEffect(() => {
+    let active = true;
+    setState({ loading: true, error: null, data: null });
+    load().then((data) => { if (!active) return; loadedAtRef.current = Date.now(); setState({ loading: false, error: null, data }); }).catch((error) => active && setState({ loading: false, error, data: null }));
+    const refresh = () => {
+      if (document.visibilityState !== 'visible') return;
+      loadRef.current().then((data) => {
+        if (!active) return;
+        loadedAtRef.current = Date.now();
+        setState((current) => (current.loading ? current : { loading: false, error: null, data }));
+      }).catch(() => { /* keep what is on screen */ });
+    };
+    const onReturn = () => { if (document.visibilityState === 'visible' && Date.now() - loadedAtRef.current > VIEW_STALE_ON_RETURN_MS) refresh(); };
+    const timer = setInterval(refresh, VIEW_REFRESH_MS);
+    document.addEventListener('visibilitychange', onReturn);
+    window.addEventListener('focus', onReturn);
+    return () => { active = false; clearInterval(timer); document.removeEventListener('visibilitychange', onReturn); window.removeEventListener('focus', onReturn); };
+  }, deps);
   return { ...state, retry: run };
 }
 

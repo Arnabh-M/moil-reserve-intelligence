@@ -12,6 +12,14 @@ self-hosted Open-Meteo / IMD numerical weather instance.
 
 SPATIAL RESOLUTION NOTICE:
 ==========================
+CACHING / RATE LIMITS:
+=====================
+Open-Meteo's free tier limits requests per IP, and a free Render instance shares its outbound IP with
+other tenants, so HTTP 429 happens even at our low volume. Successful responses are cached in-process
+(current conditions 10 min, forecasts 15 min). When the upstream fails, the last successful REAL response
+(< 6 h old, still carrying its own observation/forecast timestamps) is served instead of an error, and
+after a 429 the upstream is left alone for 10 min. No value is ever invented.
+
 These meteorological observations and forecasts are sampled for the mine site's centroid
 coordinates (approx 9-13 km model grid resolution). They represent regional atmospheric conditions,
 NOT high-resolution in-pit sensors or 300m bench-level microclimate data.
@@ -20,8 +28,11 @@ NOT high-resolution in-pit sensors or 300m bench-level microclimate data.
 from __future__ import annotations
 
 import logging
+import threading
+import time
+from collections.abc import Callable
 from datetime import datetime, timezone
-from typing import Any
+from typing import Any, TypeVar
 
 import httpx
 
@@ -36,6 +47,9 @@ logger = logging.getLogger("oresight.weather")
 
 OPEN_METEO_BASE_URL = "https://api.open-meteo.com/v1/forecast"
 HTTP_TIMEOUT_SECONDS = 10.0
+FRESH_SECONDS = {"current": 10 * 60, "forecast": 15 * 60}
+STALE_MAX_SECONDS = 6 * 3600
+RATE_LIMIT_COOLDOWN_SECONDS = 10 * 60
 USER_AGENT = "OreSight-Reserve-Intelligence/1.0 (internal-demo; +https://github.com/Arnabh-M/moil-reserve-intelligence)"
 
 # WMO Weather interpretation codes (WW)
@@ -74,10 +88,59 @@ WMO_WEATHER_CODES: dict[int, str] = {
 class WeatherServiceError(Exception):
     """Raised when external weather retrieval fails. Never fall back to synthetic data."""
 
-    def __init__(self, message: str, status_code: int = 502) -> None:
+    def __init__(self, message: str, status_code: int = 502, *, rate_limited: bool = False) -> None:
         super().__init__(message)
         self.message = message
         self.status_code = status_code
+        self.rate_limited = rate_limited
+
+
+T = TypeVar("T")
+_cache: dict[tuple, tuple[float, Any]] = {}
+_cooldown_until = 0.0
+_cache_lock = threading.Lock()
+
+
+def clear_cache() -> None:
+    """Forget cached responses and any rate-limit cooldown (tests, ops)."""
+    global _cooldown_until
+    with _cache_lock:
+        _cache.clear()
+        _cooldown_until = 0.0
+
+
+def _cached(key: tuple, fresh_seconds: int, fetch: Callable[[], T]) -> T:
+    """Serve a fresh cached value, else fetch; on upstream failure fall back to the last real value."""
+    global _cooldown_until
+    now = time.monotonic()
+    with _cache_lock:
+        hit = _cache.get(key)
+        cooling = now < _cooldown_until
+    if hit is not None and now - hit[0] < fresh_seconds:
+        return hit[1]
+    usable_stale = hit is not None and now - hit[0] < STALE_MAX_SECONDS
+    if cooling:
+        if usable_stale:
+            return hit[1]
+        raise WeatherServiceError(
+            "External weather service is rate-limiting requests; retry in a few minutes", status_code=503
+        )
+    try:
+        value = fetch()
+    except WeatherServiceError as exc:
+        if exc.rate_limited:
+            with _cache_lock:
+                _cooldown_until = time.monotonic() + RATE_LIMIT_COOLDOWN_SECONDS
+        if usable_stale:
+            logger.warning(
+                "Open-Meteo unavailable (%s); serving the last successful response from %.0f min ago",
+                exc.message, (now - hit[0]) / 60,
+            )
+            return hit[1]
+        raise
+    with _cache_lock:
+        _cache[key] = (time.monotonic(), value)
+    return value
 
 
 def get_weather_description(code: int | None) -> str:
@@ -96,11 +159,16 @@ def parse_iso_datetime(dt_str: str) -> datetime:
 
 
 def fetch_current_weather(latitude: float, longitude: float) -> dict[str, Any]:
-    """Fetch current meteorological conditions from Open-Meteo for given coordinates.
+    """Fetch current meteorological conditions from Open-Meteo for given coordinates (cached; see module doc).
 
     Raises:
-        WeatherServiceError: If the remote API request fails, times out, or returns an error.
+        WeatherServiceError: If the remote API request fails and no recent real response is cached.
     """
+    key = ("current", round(latitude, 4), round(longitude, 4))
+    return dict(_cached(key, FRESH_SECONDS["current"], lambda: _fetch_current_uncached(latitude, longitude)))
+
+
+def _fetch_current_uncached(latitude: float, longitude: float) -> dict[str, Any]:
     params = {
         "latitude": round(latitude, 5),
         "longitude": round(longitude, 5),
@@ -128,6 +196,7 @@ def fetch_current_weather(latitude: float, longitude: float) -> dict[str, Any]:
         raise WeatherServiceError(
             f"External weather service returned HTTP {exc.response.status_code}",
             status_code=502,
+            rate_limited=exc.response.status_code == 429,
         ) from exc
     except Exception as exc:
         logger.error("Open-Meteo connection error for lat=%s, lon=%s: %s", latitude, longitude, exc)
@@ -157,7 +226,7 @@ def fetch_forecast_weather(
     longitude: float,
     forecast_hours: int = 48,
 ) -> list[dict[str, Any]]:
-    """Fetch hourly weather forecast from Open-Meteo for given coordinates.
+    """Fetch hourly weather forecast from Open-Meteo for given coordinates (cached; see module doc).
 
     Args:
         latitude: Latitude in WGS84.
@@ -169,6 +238,14 @@ def fetch_forecast_weather(
     """
     forecast_hours = max(1, min(forecast_hours, 168))
     forecast_days = max(1, (forecast_hours + 23) // 24)
+    key = ("forecast", round(latitude, 4), round(longitude, 4), forecast_days)
+    points = _cached(
+        key, FRESH_SECONDS["forecast"], lambda: _fetch_forecast_uncached(latitude, longitude, forecast_days)
+    )
+    return [dict(p) for p in points[:forecast_hours]]
+
+
+def _fetch_forecast_uncached(latitude: float, longitude: float, forecast_days: int) -> list[dict[str, Any]]:
 
     params = {
         "latitude": round(latitude, 5),
@@ -198,6 +275,7 @@ def fetch_forecast_weather(
         raise WeatherServiceError(
             f"External weather service returned HTTP {exc.response.status_code}",
             status_code=502,
+            rate_limited=exc.response.status_code == 429,
         ) from exc
     except Exception as exc:
         logger.error("Open-Meteo connection error for forecast: %s", exc)
@@ -207,7 +285,7 @@ def fetch_forecast_weather(
     if not hourly or "time" not in hourly:
         raise WeatherServiceError("Weather service response missing 'hourly' payload", status_code=502)
 
-    times = hourly["time"][:forecast_hours]
+    times = hourly["time"]
     temps = hourly.get("temperature_2m", [])
     humidities = hourly.get("relative_humidity_2m", [])
     precips = hourly.get("precipitation", [])

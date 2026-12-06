@@ -15,6 +15,17 @@ def _watcher_never_calls_live_weather(monkeypatch):
     monkeypatch.setattr(watcher, "fetch_site_rain_forecast", lambda *_a, **_k: [])
 
 
+@pytest.fixture(autouse=True)
+def _fresh_weather_cache():
+    """weather_service caches responses and serves the last good one on upstream errors; each test starts
+    from an empty cache so mocked responses/errors are what the code under test sees."""
+    from app.services import weather_service
+
+    weather_service.clear_cache()
+    yield
+    weather_service.clear_cache()
+
+
 @pytest.fixture(scope="session", autouse=True)
 def _remove_equipment_risk_events_left_by_the_suite():
     """Tests that toggle equipment status open `equipment_failure` (reason "Smoke test failure") and

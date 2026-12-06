@@ -107,11 +107,57 @@ cd oresight-backend; venv\Scripts\python -m scripts.simulator_sweep --old-rev 10
 cd oresight-frontend; pnpm typecheck; pnpm build             # tsc + vite build (~40 s)
 ```
 
-## Before a demo: re-date the data (production = Render API + Supabase + Aura)
+## Keeping production alive and current (Render API + Supabase + Aura)
 
-The demo data ends 2026-09-22 and every "last N days" view is wall-clock based, so production goes empty as time passes.
-`oresight-backend/scripts/refresh_demo_dates.py` shifts the whole timeline forward by one constant offset so the newest
-production record lands on yesterday (UTC), keeping spacing and the scenario stories. Run from `oresight-backend/`.
+Production is the Vercel frontend -> Render free web service (`oresight-api`) -> Supabase Postgres (free) + Neo4j Aura (free).
+Every free tier sleeps when idle, and each sleep has a different cost:
+
+| Piece | Sleeps after | What breaks |
+|---|---|---|
+| Render web service | ~15 min with no HTTP traffic | first request waits ~1 min (cold start); the in-process scheduler (watcher, demo refresh) does not run while asleep |
+| Supabase project | ~7 days without activity | **paused**: every DB-backed endpoint answers 503 after a 15 s connect timeout; needs a manual "Restore project" |
+| Aura Free instance | ~3 days without activity | paused: graph endpoints 503 until resumed in the Aura console |
+
+What keeps it up now:
+
+1. **External keep-alive ping (set up once, outside the repo).** A free cron at https://cron-job.org (or UptimeRobot) calls
+   `GET https://oresight-api.onrender.com/health` **every 10 minutes**. `/health` runs `SELECT 1` on Postgres and a Neo4j
+   ping, so one request keeps all three awake. A free Render workspace has 750 instance-hours/month, enough for one
+   always-on service. Optional second job, daily ~00:30 UTC: `POST https://oresight-api.onrender.com/admin/refresh-demo-dates`
+   with header `X-Admin-Token: <ADMIN_TOKEN>` (a backup trigger; the API also does this itself, see 2).
+2. **Automatic demo re-dating (in the API).** With `DEMO_AUTO_REFRESH=true` on Render, the scheduler runs the refresh below
+   daily at 00:05 UTC **and once ~45 s after every startup**, so an instance that slept through midnight catches up as soon as
+   anything wakes it. `GET /admin/jobs` shows `refresh_demo_dates` with its last status and next run.
+3. **Frontend resilience.** GET requests retry on 502/503/504/network errors for ~30 s (cold start / DB reconnect) before a
+   view shows "Could not load this view"; every view re-fetches silently every 5 min and when you return to the tab.
+4. **Weather.** Open-Meteo rate-limits per IP (Render's outbound IPs are shared), so responses are cached (10/15 min) and on a
+   429 the last real reading (< 6 h old) is served and the upstream is left alone for 10 min.
+
+Render environment variables for this (Dashboard -> oresight-api -> Environment):
+
+```
+DEMO_AUTO_REFRESH=true
+ADMIN_TOKEN=<long random string; only needed for the admin endpoint / cron backup>
+# optional: DEMO_REFRESH_HOUR_UTC=0  DEMO_REFRESH_MINUTE_UTC=5  DEMO_REFRESH_STARTUP_DELAY_SECONDS=45
+```
+
+If the site still shows "Could not load this view": `curl.exe https://oresight-api.onrender.com/health`. `"db":"unavailable"`
+= Supabase paused (Restore project, then restart the Render service); `"neo4j":"unavailable"` = Aura paused (Resume).
+Check `curl.exe https://oresight-api.onrender.com/admin/jobs` for `refresh_demo_dates` errors.
+
+## Re-dating the data (what the automatic refresh does; manual fallback)
+
+The demo data is a fixed slice of time and every "last N days" view is wall-clock based, so production goes empty as time passes.
+`oresight-backend/scripts/refresh_demo_dates.py` shifts the seeded timeline forward by one constant offset so the newest
+seeded production record lands on yesterday (UTC), keeping spacing and the scenario stories. The API runs it automatically
+(above); the manual steps below are for a one-off run or a dry-run check. Run from `oresight-backend/`.
+
+Live data is left alone: rows created more than a day after the seed batch (Field Intake production entries), equipment
+status changes with source `manual`/`bulk`/`sync`, and the Watcher's live `weather_advisory_rain`/`weather_heavy_rain` alerts
+keep their real dates and never set the offset. A seeded production row whose new slot (site, date, shift) is held by a live
+entry is hidden 100 years in the past (reported as `shadowed=` / "hidden behind live entries") and comes back once the
+timeline moves past that slot; nothing is deleted. Overlapping runs are serialised with a Postgres advisory lock (the second
+sees offset 0).
 
 1. **Back up first.** Dump every row of `production_records`, `blast_events`, `equipment_status_log`, `equipment`, `risk_events`
    (Supabase) and the `WeatherEvent`/`BlastPlan`/`Equipment`/`RiskEvent` nodes with all properties (Aura) into a git-ignored
