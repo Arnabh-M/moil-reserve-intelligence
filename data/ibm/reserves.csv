@@ -1,0 +1,28 @@
+mine_id,site_id,as_on_date,unfc_code,category,kind,tonnes,suggested_confidence,note,source_url,inspection_date
+balaghat_bharveli,balaghat,2024-04-01,,reserve (UNFC code not stated),reserve,13577198,,,https://ibm.gov.in/writereaddata/files/1748946720683ecf2058f67mcdr_Balaghat_182.300_hect..pdf,2024-11-28
+balaghat_bharveli,balaghat,2024-04-01,,resource UNFC 211 + 332 combined,resource,11285361,,,https://ibm.gov.in/writereaddata/files/1748946720683ecf2058f67mcdr_Balaghat_182.300_hect..pdf,2024-11-28
+balaghat_bharveli,balaghat,2023-04-01,,reserve (UNFC code not stated),reserve,13959581,,BAL23 report gives 14244963 t for the same date - conflict,https://ibm.gov.in/writereaddata/files/1748946720683ecf2058f67mcdr_Balaghat_182.300_hect..pdf,2024-11-28
+balaghat_bharveli,balaghat,2023-04-01,,reserve (UNFC code not stated),reserve,14244963,,BAL24 report gives 13959581 t for the same date - conflict,https://ibm.gov.in/writereaddata/files/170644456565b647150fd56mcdr_balaghat_182.3_Hect.pdf,2023-10-10
+balaghat_bharveli,balaghat,2023-04-01,,resource UNFC 211 + 332 combined,resource,10520861,,,https://ibm.gov.in/writereaddata/files/170644456565b647150fd56mcdr_balaghat_182.3_Hect.pdf,2023-10-10
+ukwa,balaghat,2024-03-31,111,Proved mineral reserve,reserve,1092329,0.95,,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,2024-03-31,122,Probable mineral reserve,reserve,1174187,0.8,,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+tirodi,,2024-03-31,,reserve (UNFC code not stated),reserve,772198,,,https://ibm.gov.in/writereaddata/files/174334130967e946fd3c779mcdr_Tirodi_254.593_hect..pdf,2024-10-02
+tirodi,,2023-04-01,,reserve (UNFC code not stated),reserve,798964,,,https://ibm.gov.in/writereaddata/files/174334130967e946fd3c779mcdr_Tirodi_254.593_hect..pdf,2024-10-02
+sitapatore,,2024-03-31,,reserve (UNFC code not stated),reserve,331205.84,,,https://ibm.gov.in/writereaddata/files/174332742667e910c2056e0mcdr_Sitapathore_43.353_Hect..pdf,2024-10-02
+chikla,bhandara,2022-01-31,111,Proved mineral reserve,reserve,1488942,0.95,Date printed as 31/01/2022,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,2022-01-31,121,Probable mineral reserve,reserve,434331,0.85,Date printed as 31/01/2022,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,2022-01-31,211,Feasibility mineral resource,resource,368355,0.7,Date printed as 31/01/2022,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,2022-01-31,222,Prefeasibility mineral resource,resource,2598901,0.55,Date printed as 31/01/2022,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+beldongri,nagpur,2021-12-01,111,Proved mineral reserve,reserve,119828,0.95,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,2021-12-01,121,Probable mineral reserve,reserve,24568,0.85,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+munsar,nagpur,2021-04-01,111,Proved mineral reserve,reserve,1964009,0.95,Report labels date both 01/04/20 and 01.04.2021,https://ibm.gov.in/writereaddata/files/1687868888649ad5d8498a1mcdr_rep_revisedMUNSAR.pdf,2022-01-19
+munsar,nagpur,2021-04-01,121,Probable mineral reserve,reserve,205625,0.85,Report labels date both 01/04/20 and 01.04.2021,https://ibm.gov.in/writereaddata/files/1687868888649ad5d8498a1mcdr_rep_revisedMUNSAR.pdf,2022-01-19
+munsar,nagpur,2021-04-01,211,Feasibility mineral resource,resource,407015,0.7,Report labels date both 01/04/20 and 01.04.2021,https://ibm.gov.in/writereaddata/files/1687868888649ad5d8498a1mcdr_rep_revisedMUNSAR.pdf,2022-01-19
+munsar,nagpur,2021-04-01,222,Prefeasibility mineral resource,resource,1554973,0.55,Report labels date both 01/04/20 and 01.04.2021,https://ibm.gov.in/writereaddata/files/1687868888649ad5d8498a1mcdr_rep_revisedMUNSAR.pdf,2022-01-19
+munsar,nagpur,2021-04-01,332,Indicated mineral resource,resource,801955,0.4,Report labels date both 01/04/20 and 01.04.2021,https://ibm.gov.in/writereaddata/files/1687868888649ad5d8498a1mcdr_rep_revisedMUNSAR.pdf,2022-01-19
+munsar,nagpur,2021-04-01,333,Inferred mineral resource,resource,281190,0.25,Report labels date both 01/04/20 and 01.04.2021,https://ibm.gov.in/writereaddata/files/1687868888649ad5d8498a1mcdr_rep_revisedMUNSAR.pdf,2022-01-19
+gumgaon,nagpur,2021-04-01,111,Proved mineral reserve,reserve,2747134,0.95,35.97 ha lease only,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,2021-04-01,221,Prefeasibility mineral resource,resource,5710187,0.6,35.97 ha lease only,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,2021-04-01,332,Indicated mineral resource,resource,218750,0.4,35.97 ha lease only,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+kandri,nagpur,2017-04-01,,reserve (UNFC code not stated),reserve,1568451,,,https://ibm.gov.in/writereaddata/files/08162018180251MCDR%20kandri.pdf,2017-09-13
+dongri_buzurg,bhandara,2017-04-01,,reserve (UNFC code not stated),reserve,10880612,,Unit not printed; assumed tonnes,https://ibm.gov.in/writereaddata/files/08202018160439MCDR%20Dongri%20Main%20Lease.pdf,2017-12-27

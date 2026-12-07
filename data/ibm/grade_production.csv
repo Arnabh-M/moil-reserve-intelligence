@@ -1,0 +1,26 @@
+mine_id,site_id,fiscal_year,grade_band_mn_pct,grade_low_pct,grade_high_pct,opening_stock_t,production_t,despatch_t,closing_stock_t,ex_mine_price_inr_per_t,note,source_url,inspection_date
+balaghat_bharveli,balaghat,2022-23,<25,0,25,1892.28,37734.8,21172.31,18454.77,5154.44,,https://ibm.gov.in/writereaddata/files/170644456565b647150fd56mcdr_balaghat_182.3_Hect.pdf,2023-10-10
+balaghat_bharveli,balaghat,2022-23,25-35,25,35,1235.103,137651.42,136463.22,2423.303,3808.49,,https://ibm.gov.in/writereaddata/files/170644456565b647150fd56mcdr_balaghat_182.3_Hect.pdf,2023-10-10
+balaghat_bharveli,balaghat,2022-23,>=46,46,,825.89,117562,112088.69,6299.2,25074.28,,https://ibm.gov.in/writereaddata/files/170644456565b647150fd56mcdr_balaghat_182.3_Hect.pdf,2023-10-10
+balaghat_bharveli,balaghat,2023-24,<25,0,25,18454.77,108816.669,70088.63,57182.809,3436.01,,https://ibm.gov.in/writereaddata/files/1748946720683ecf2058f67mcdr_Balaghat_182.300_hect..pdf,2024-11-28
+balaghat_bharveli,balaghat,2023-24,25-35,25,35,2423.303,134372.807,136563.14,232.97,2668.27,,https://ibm.gov.in/writereaddata/files/1748946720683ecf2058f67mcdr_Balaghat_182.300_hect..pdf,2024-11-28
+balaghat_bharveli,balaghat,2023-24,>=46,46,,6299.2,134451.0,140261.47,488.73,19572.05,,https://ibm.gov.in/writereaddata/files/1748946720683ecf2058f67mcdr_Balaghat_182.300_hect..pdf,2024-11-28
+ukwa,balaghat,2022-23,<25,0,25,,,,16817,4709.07,Stock figures printed as ROM stock,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,2022-23,25-35,25,35,,,,3101,9942.03,Stock figures printed as ROM stock,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,2022-23,35-46,35,46,,,,37.92,15243.41,Stock figures printed as ROM stock,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,2022-23,>=46,46,,,,,4.08,24142,Stock figures printed as ROM stock,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+tirodi,,2023-24,<25,0,25,,,,20001.68,2426.68,Closing stock as on 01.04.2024,https://ibm.gov.in/writereaddata/files/174334130967e946fd3c779mcdr_Tirodi_254.593_hect..pdf,2024-10-02
+tirodi,,2023-24,25-35,25,35,,,,29259.9,6023.78,Closing stock as on 01.04.2024,https://ibm.gov.in/writereaddata/files/174334130967e946fd3c779mcdr_Tirodi_254.593_hect..pdf,2024-10-02
+tirodi,,2023-24,35-46,35,46,,,,,11688.23,Closing stock as on 01.04.2024,https://ibm.gov.in/writereaddata/files/174334130967e946fd3c779mcdr_Tirodi_254.593_hect..pdf,2024-10-02
+sitapatore,,2023-24,25-35,25,35,,,,,6803.2,,https://ibm.gov.in/writereaddata/files/174332742667e910c2056e0mcdr_Sitapathore_43.353_Hect..pdf,2024-10-02
+sitapatore,,2023-24,35-46,35,46,,,,,12002.51,,https://ibm.gov.in/writereaddata/files/174332742667e910c2056e0mcdr_Sitapathore_43.353_Hect..pdf,2024-10-02
+chikla,bhandara,2022-23,<25,0,25,,,,0.45,,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,2022-23,25-35,25,35,,,,172.71,6090.37,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,2022-23,35-46,35,46,,,,65.25,12525.7,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+beldongri,nagpur,2022-23,<25,0,25,859.947,,,1042.9,4591.55,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,2022-23,25-35,25,35,0.37,,,90.02,5899.86,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,2022-23,35-46,35,46,289.0,,,112.62,14468.46,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+gumgaon,nagpur,2020-21,<25,0,25,0,97,0,97,,,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,2020-21,25-35,25,35,4131.3,23321.89,25206.86,2246.33,7229.73,,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,2020-21,35-46,35,46,1437.0,13717.92,14746.06,408.86,,,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,2020-21,>=46,46,,,,,,13639.75,Price printed for 46%+ band though no 46%+ production is listed,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01

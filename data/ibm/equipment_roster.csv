@@ -1,0 +1,50 @@
+mine_id,site_id,equipment_type,count,capacity,capacity_unit,note,source_url,inspection_date
+chikla,bhandara,Winding engine (electric),1,422,kg,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Winding engine (electric),1,250,kg,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Diesel generator,2,1500,kWh (as printed),,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Diesel generator,1,500,kWh (as printed),,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Ventilation fan,3,,,Fan capacity printed as placeholder 99999,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Pump (electric),9,2000,L/min,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Tipper,6,9,m3,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Air compressor,9,28,m3/min,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Locomotive (non-electric),4,3,t,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Explosive van,1,,,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Crusher,3,,,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Conveyor belt,5,,,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+chikla,bhandara,Front end loader,1,,,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+beldongri,nagpur,Air compressor,2,17,m3/min,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,Dumper,2,10,t,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,Front end loader,1,,,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,Diesel generator,1,400,kWh (as printed),,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,Haulage (electric),1,,,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,Ventilation fan,1,,,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,Winding engine (electric),1,7607,kg,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,Rock drill (non-electric),6,320,mm,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,Pump (electric),9,,,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+beldongri,nagpur,Jeep/tractor,1,,,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+sitapatore,,Hydraulic shovel,1,,,,https://ibm.gov.in/writereaddata/files/174332742667e910c2056e0mcdr_Sitapathore_43.353_Hect..pdf,2024-10-02
+sitapatore,,Dozer,1,,,,https://ibm.gov.in/writereaddata/files/174332742667e910c2056e0mcdr_Sitapathore_43.353_Hect..pdf,2024-10-02
+sitapatore,,Tipper,2,,,,https://ibm.gov.in/writereaddata/files/174332742667e910c2056e0mcdr_Sitapathore_43.353_Hect..pdf,2024-10-02
+sitapatore,,Blast hole drill,1,,,,https://ibm.gov.in/writereaddata/files/174332742667e910c2056e0mcdr_Sitapathore_43.353_Hect..pdf,2024-10-02
+sitapatore,,Front end loader,1,,,,https://ibm.gov.in/writereaddata/files/174332742667e910c2056e0mcdr_Sitapathore_43.353_Hect..pdf,2024-10-02
+tirodi,,Dumper,10,,,List ends with 'etc.',https://ibm.gov.in/writereaddata/files/174334130967e946fd3c779mcdr_Tirodi_254.593_hect..pdf,2024-10-02
+tirodi,,Shovel,5,,,List ends with 'etc.',https://ibm.gov.in/writereaddata/files/174334130967e946fd3c779mcdr_Tirodi_254.593_hect..pdf,2024-10-02
+gumgaon,nagpur,Pump,17,,,Combined for all Gumgaon leases,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,Locomotive,7,,,Combined for all Gumgaon leases,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,Tipper,3,,,Combined for all Gumgaon leases,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,Loader,2,,,Combined for all Gumgaon leases,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,Winding engine,1,,,Combined for all Gumgaon leases,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,Air compressor,4,,,Combined for all Gumgaon leases,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,Ventilation fan,1,,,Combined for all Gumgaon leases,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,Rock drill,1,,,Combined for all Gumgaon leases,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+ukwa,balaghat,Ventilation fan,,300,m3/h,Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,Rock drill (non-electric),,32,mm,Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,Diesel generator,,1500,kWh (as printed),Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,Air compressor,,1000,m3/min (as printed),Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,Front end loader,,0.9,m3,Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,Air compressor,,600,m3/min (as printed),Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,Backhoe,,1.1,m3,Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,Electric conveyor,,40,t/h,Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,Crane,,12,t,Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,Explosive van,,1,t,Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+ukwa,balaghat,Jeep/tractor,,60,HP,Count not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25

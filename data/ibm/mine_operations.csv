@@ -1,0 +1,13 @@
+mine_id,site_id,fiscal_year,cost_of_production_inr_per_t,saleable_proposed_t,saleable_actual_t,recovery_pct,rejects_proposed_t,rejects_actual_t,overburden_proposed_m3,overburden_actual_m3,sand_stowing_proposed_m3,sand_stowing_actual_m3,boreholes_proposed,boreholes_actual,drilling_proposed_m,drilling_actual_m,exploration_spend_proposed_lakh_inr,exploration_spend_actual_lakh_inr,note,source_url,inspection_date
+balaghat_bharveli,balaghat,2022-23,8346.95,314780,292948.22,,34976,36026.78,44494,8810,79855,77102,5,8,,,104.8,190.367,Boreholes are backlog boreholes,https://ibm.gov.in/writereaddata/files/170644456565b647150fd56mcdr_balaghat_182.3_Hect.pdf,2023-10-10
+balaghat_bharveli,balaghat,2023-24,6909.03,344145,377640.476,,38238,4743,28908,24245,89048,81283,5,26,3270,11140,130.8,334.2,,https://ibm.gov.in/writereaddata/files/1748946720683ecf2058f67mcdr_Balaghat_182.300_hect..pdf,2024-11-28
+ukwa,balaghat,2022-23,6198.51,,,100,10150,0,,,30000,28000,,,,,,,Cost basis (per tonne) not printed,https://ibm.gov.in/writereaddata/files/1730980127672ca91f29bd1mcdr_Ukwa_199.067_hect..pdf,2023-09-25
+tirodi,,2023-24,,,109000,,,,405520,146564,,,,,,,,,,https://ibm.gov.in/writereaddata/files/174334130967e946fd3c779mcdr_Tirodi_254.593_hect..pdf,2024-10-02
+sitapatore,,2023-24,,27000,16985,,,,194548,125234.11,,,9,0,,,,,,https://ibm.gov.in/writereaddata/files/174332742667e910c2056e0mcdr_Sitapathore_43.353_Hect..pdf,2024-10-02
+chikla,bhandara,2022-23,7460.48,,,100,,,,,,,4,2,,,,,,https://ibm.gov.in/writereaddata/files/17180860926667e9cccd878mcdr_rep_Chikla_28.6.2023_OPG.pdf,2023-06-28
+beldongri,nagpur,2022-23,31130.4,,,,,,,,,,,,,,,,,https://ibm.gov.in/writereaddata/files/17180862706667ea7e25783mcdr_rep_Beldongari.pdf,2023-05-15
+munsar,nagpur,2020-21,,,,99,,169,,,,,,,,,,,,https://ibm.gov.in/writereaddata/files/1687868888649ad5d8498a1mcdr_rep_revisedMUNSAR.pdf,2022-01-19
+gumgaon,nagpur,2020-21,6504.93,,,,,,,,,,,,,,,,Inspector notes cost calculation was not done properly,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+gumgaon,nagpur,2021-22,,,35397.051,88,8000,4830,,,,,,,,,,,Apr-Nov 2021 only; proposed recovery 90%,https://ibm.gov.in/writereaddata/files/05202022152703Gumgaon_35_MCDR_MKK.pdf,2021-12-01
+kandri,nagpur,2016-17,,,,,,,,,,,,,,,,,Proposed recovery 83% incl. fines; sub-grade 8182 t (proposed 17230 t),https://ibm.gov.in/writereaddata/files/08162018180251MCDR%20kandri.pdf,2017-09-13
+dongri_buzurg,bhandara,2016-17,,,,83,,,1730178,3874603,,,,,,,,,Rejects 31422 m3 (proposed 25714 m3); stripping ratio actual 1:16 vs proposed 1:4,https://ibm.gov.in/writereaddata/files/08202018160439MCDR%20Dongri%20Main%20Lease.pdf,2017-12-27
