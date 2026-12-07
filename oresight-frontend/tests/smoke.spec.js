@@ -6,7 +6,7 @@ import { fileURLToPath } from 'url';
 const BACKEND_URL = process.env.VITE_API_BASE_URL || 'http://localhost:8000';
 const PROJECT_ROOT = path.dirname(fileURLToPath(import.meta.url)) + '/..';
 
-const ROUTES = ['/', '/map', '/reports', '/simulator', '/field-intake', '/settings', '/site/1', '/site/2', '/site/3', '/login', '/nope'];
+const ROUTES = ['/', '/map', '/reports', '/ibm', '/simulator', '/field-intake', '/settings', '/site/1', '/site/2', '/site/3', '/login', '/nope'];
 const REDIRECTS = [
   ['/timeline', '/reports'],
   ['/recommendations', '/reports'],
@@ -266,5 +266,16 @@ test.describe('causal graph contract', () => {
     expect(resolved.hasZone, 'GET /reserve-zones?site_id=2 returned no zones to exercise the panel path against').toBe(true);
     expect(resolved.eventId, 'The Nagpur zone panel resolution path produced no risk event id').toBeTruthy();
     expect(resolved.graphSource, `A Nagpur reserve zone must resolve to the HT-302 neo4j causal graph; got graph_source="${resolved.graphSource}" for risk ${resolved.eventId}. "postgres_fallback" means the Map zone panel has drifted back to picking Drill NAG-1 instead of sharing getSitePrimaryRisk with the site page.`).toBe('neo4j');
+  });
+});
+
+test.describe('IBM real data view', () => {
+  test('renders real IBM rows with the badge, chart and PDF links', async ({ page }) => {
+    await page.goto('/ibm?mine=chikla');
+    await expect(page.getByTestId('badge-real-data')).toHaveText(/Real data · IBM MCDR/);
+    await expect(page.getByTestId('chart-ibm-production').locator('.recharts-bar-rectangle').first()).toBeVisible();
+    await expect(page.getByTestId('table-ibm-reserves')).toContainText('14,88,942'); // Chikla UNFC 111, en-IN grouping
+    const pdfLinks = page.locator('a[href^="https://ibm.gov.in/"]');
+    expect(await pdfLinks.count()).toBeGreaterThan(0);
   });
 });
