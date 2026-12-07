@@ -87,7 +87,16 @@ them — the same way a human would run them one at a time):
                                  (import_p2_data deletes those rows). Was a
                                  separate manual step until now.
 
- 13. scripts.clean_test_residue removes risk events that tests or manual status toggling leave
+ 13. scripts.load_ibm_data      REAL data layer: data/ibm/*.csv (IBM MCDR inspection reports)
+                                 -> mines, mine_annual_production, mine_reserves, ... Needs the
+                                 sites (step 2). Writes only the IBM tables; idempotent.
+ 14. scripts.sync_ibm_graph     Mine / InspectionFinding nodes + PART_OF / FLAGS edges in Neo4j.
+                                 Must run AFTER step 6 (load_graph --reset wipes them).
+ 15. scripts.seed_ibm_site_notes
+                                 one "[IBM <date>] ..." site note per inspection finding, with
+                                 embeddings, so RAG search returns real compliance signals.
+
+ 16. scripts.clean_test_residue removes risk events that tests or manual status toggling leave
                                  behind ("Smoke test failure" and equipment_flapping), so a pre-demo
                                  rebuild always ends clean.
 
@@ -128,6 +137,9 @@ STEPS: list[tuple[str, list[str]]] = [
         "scripts.backfill_equipment_status_log  (downtime history -> equipment_status_log; AFTER import_p2_data)",
         ["-m", "scripts.backfill_equipment_status_log"],
     ),
+    ("scripts.load_ibm_data  (REAL IBM MCDR data -> mines + 6 mine_* tables; idempotent)", ["-m", "scripts.load_ibm_data"]),
+    ("scripts.sync_ibm_graph  (IBM mines + findings -> Neo4j; AFTER load_graph --reset)", ["-m", "scripts.sync_ibm_graph"]),
+    ("scripts.seed_ibm_site_notes  (IBM findings -> site notes + embeddings)", ["-m", "scripts.seed_ibm_site_notes"]),
     ("scripts.clean_test_residue  (drop 'Smoke test failure' / flapping risk events left by tests)", ["-m", "scripts.clean_test_residue"]),
 ]
 
