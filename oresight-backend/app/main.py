@@ -22,6 +22,7 @@ from app.routers import (
     config,
     demo,
     equipment,
+    ibm,
     kpi,
     production,
     recommendations,
@@ -258,6 +259,7 @@ def create_app() -> FastAPI:
     app.include_router(admin.router)
     app.include_router(config.router)
     app.include_router(weather.router)
+    app.include_router(ibm.router)
 
     return app
 
