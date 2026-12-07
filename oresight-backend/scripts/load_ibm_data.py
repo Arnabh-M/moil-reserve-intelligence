@@ -28,6 +28,7 @@ Run from oresight-backend/ (after `alembic upgrade head` and app.seed_dev):
 
     python -m scripts.load_ibm_data
     python -m scripts.load_ibm_data --dir ../data/ibm
+    python -m scripts.load_ibm_data --dry-run   # load in a transaction, print counts, roll back
 
 Neo4j and site notes are separate steps (scripts.sync_ibm_graph,
 scripts.seed_ibm_site_notes) so this one needs only Postgres.
@@ -317,16 +318,25 @@ def load_ibm_data(db: Session, ibm_dir: Path = DEFAULT_IBM_DIR) -> dict[str, dic
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dir", type=Path, default=DEFAULT_IBM_DIR, help="folder with the IBM CSVs")
+    parser.add_argument("--dry-run", action="store_true", help="load inside a transaction, print counts, roll back")
     args = parser.parse_args(argv)
 
+    from app.config import get_settings
+    from app.main import mask_db_url
+
+    print(f"Target database: {mask_db_url(get_settings().DATABASE_URL)}")
     db = SessionLocal()
     try:
         result = load_ibm_data(db, args.dir)
-        db.commit()
+        if args.dry_run:
+            db.rollback()
+        else:
+            db.commit()
     finally:
         db.close()
 
-    print(f"IBM real-data layer loaded from {args.dir}")
+    verb = "DRY RUN (rolled back), would load" if args.dry_run else "IBM real-data layer loaded"
+    print(f"{verb} from {args.dir}")
     print(f"  {'table':<26}{'upserted':>9}{'in table':>10}")
     for table, c in result.items():
         print(f"  {table:<26}{c['upserted']:>9}{c['total']:>10}")

@@ -69,6 +69,10 @@ def seed_ibm_site_notes(db: Session) -> dict[str, int]:
 
 
 def main() -> int:
+    from app.config import get_settings
+    from app.main import mask_db_url
+
+    print(f"Target database: {mask_db_url(get_settings().DATABASE_URL)}")
     db = SessionLocal()
     try:
         r = seed_ibm_site_notes(db)

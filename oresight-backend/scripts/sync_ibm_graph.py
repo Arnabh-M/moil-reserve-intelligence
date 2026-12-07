@@ -228,7 +228,21 @@ def sync_ibm_graph(db: Session, driver) -> dict:
 
 def main() -> int:
     logging.basicConfig(level=logging.INFO, format="%(message)s")
+    # Some Windows machines intercept TLS (antivirus / proxy) and Aura (neo4j+s://) then fails
+    # certificate checks; use the OS trust store when available (same as scripts.refresh_demo_dates).
+    try:  # pragma: no cover - environment specific
+        import truststore
+
+        truststore.inject_into_ssl()
+    except Exception:  # noqa: BLE001
+        pass
+    from app.config import get_settings
     from app.graph_db import close_graph_driver, init_graph_driver
+    from app.main import mask_db_url
+
+    settings = get_settings()
+    print(f"Reading Postgres: {mask_db_url(settings.DATABASE_URL)}")
+    print(f"Writing Neo4j:    {settings.NEO4J_URI}")
 
     db = SessionLocal()
     driver = init_graph_driver()

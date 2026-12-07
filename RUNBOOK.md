@@ -132,8 +132,19 @@ curl.exe http://localhost:8000/ibm/mines              # 10 mines; /ibm/mines/chi
   regenerate synthetic data or retrain anything.
 - **Production (Render + Supabase + Aura):** the API does not run migrations on deploy. Before (or right after) deploying a
   build that includes the `/ibm` router, run `alembic upgrade head`, `scripts.load_ibm_data`, `scripts.sync_ibm_graph` and
-  `scripts.seed_ibm_site_notes` with `.env` pointed at production. Until then `/ibm/*` answers 500 (tables missing); no
-  other endpoint is affected.
+  `scripts.seed_ibm_site_notes` against production. Until then `/ibm/*` answers 500 (tables missing); no other endpoint is
+  affected. Same pattern as the re-dating procedure below: Supabase for this shell only, Aura from `NEO4J_*` in `.env`:
+  ```powershell
+  cd oresight-backend
+  Get-Content .env.supabase | ForEach-Object { if ($_ -match '^SUPABASE_DATABASE_URL=(.*)$') { $env:DATABASE_URL = $Matches[1].Trim('"').Trim("'") } }
+  venv\Scripts\python -m alembic current                    # prints the Supabase revision; must NOT say localhost
+  venv\Scripts\python -m alembic upgrade head               # adds the 7 IBM tables (additive only)
+  venv\Scripts\python -m scripts.load_ibm_data --dry-run    # "Target database:" must be the Supabase host; rolls back
+  venv\Scripts\python -m scripts.load_ibm_data
+  venv\Scripts\python -m scripts.sync_ibm_graph             # prints the Neo4j URI it writes to (Aura)
+  venv\Scripts\python -m scripts.seed_ibm_site_notes
+  Remove-Item Env:DATABASE_URL                              # back to local for this shell
+  ```
 
 ## Keeping production alive and current (Render API + Supabase + Aura)
 
