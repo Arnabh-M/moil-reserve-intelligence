@@ -121,15 +121,6 @@
           "source_urls": []
         },
         {
-          "name": "Sitapatore",
-          "lat": 21.5317,
-          "lon": 79.7479,
-          "confidence": "medium",
-          "included": true,
-          "source": "Verification report 2026-09-23 (also spelled Sitasaongi)",
-          "source_urls": []
-        },
-        {
           "name": "Dongri Buzurg",
           "lat": 21.5502,
           "lon": 79.694,
@@ -140,10 +131,10 @@
         }
       ],
       "bbox": {
-        "min_lat": 21.486481,
+        "min_lat": 21.493281,
         "max_lat": 21.595419,
-        "min_lon": 79.645712,
-        "max_lon": 79.800588
+        "min_lon": 79.645711,
+        "max_lon": 79.800589
       }
     }
   ],
@@ -157,6 +148,18 @@
       "source": "OpenStreetMap quarry feature \"Tirodi Mine\"",
       "note": "EXCLUDED for now, by decision of 2026-09-23. Administratively in Balaghat district (MP) but ~55 km west of Bharveli and geologically in the Sausar belt; folding it into the balaghat AOI would make that box 3617 km2 and overlap the bhandara box in longitude, which silently breaks assign_site_id. Promote it to a 4th site rather than merging it. Renders on the MOIL mines point layer as a provisional marker.",
       "source_urls": []
+    },
+    {
+      "name": "Sitapatore",
+      "lat": null,
+      "lon": null,
+      "confidence": "none",
+      "included": false,
+      "source": "IBM MCDR inspection report, inspected 2024-10-02: Sitapatore Manganese Mine, IBM mine code 40MPR01016, Balaghat district (MP), post office Tirodi. The report gives local grid references only, no lat/long.",
+      "note": "No coordinates until the pit is located. Was previously placed in the bhandara AOI at 21.5317, 79.7479 ('also spelled Sitasaongi'), but per IBM, Sitasaongi is the postal address of Chikla mine (Bhandara), not Sitapatore; Sitapatore is near Tirodi in Balaghat district, MP. Listed on the MOIL mines layer with no point.",
+      "source_urls": [
+        "https://ibm.gov.in/writereaddata/files/174332742667e910c2056e0mcdr_Sitapathore_43.353_Hect..pdf"
+      ]
     }
   ],
   "combined_bbox": [79.217755, 21.352881, 80.515012, 22.016019]

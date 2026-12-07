@@ -53,6 +53,18 @@ def load_canonical() -> dict:
     return json.loads(CANONICAL.read_text(encoding="utf-8"))
 
 
+def dump_canonical(doc: dict) -> str:
+    """Serialise the canonical document in its committed layout: 2-space
+    indent, UTF-8 as-is, `combined_bbox` on one line. For scripts that edit
+    data/moil_sites.json (e.g. scripts.calibrate_targets_from_ibm) so a change
+    to one value is a one-line diff."""
+    text = json.dumps(doc, indent=2, ensure_ascii=False) + "\n"
+    combined = json.dumps(doc["combined_bbox"])
+    start = text.index('"combined_bbox": [')
+    end = text.index("]", start) + 1
+    return text[:start] + f'"combined_bbox": {combined}' + text[end:]
+
+
 def compute_bbox(mines: list[dict], buffer_km: float) -> dict:
     """Bounding box of the *included* mines, buffered by `buffer_km` a side."""
     included = [m for m in mines if m.get("included", True)]
@@ -100,7 +112,18 @@ def verify(doc: dict) -> list[str]:
     buffer_km = doc["buffer_km"]
     sites = doc["sites"]
 
+    unplaceable = set()
     for site in sites:
+        for mine in site["mines"]:
+            if mine.get("included", True) and (mine.get("lat") is None or mine.get("lon") is None):
+                unplaceable.add(site["key"])
+                problems.append(
+                    f"site '{site['key']}': included mine '{mine['name']}' has no coordinates"
+                )
+
+    for site in sites:
+        if site["key"] in unplaceable:
+            continue
         expected = compute_bbox(site["mines"], buffer_km)
         if site["bbox"] != expected:
             problems.append(
@@ -158,9 +181,14 @@ def build_mines_geojson(doc: dict) -> dict:
 
 
 def _mine_feature(mine: dict, site_key: str | None, site_name: str | None) -> dict:
+    # A mine with no known coordinate (lat/lon null, e.g. Sitapatore) is still
+    # listed, with a null geometry (valid GeoJSON; MapLibre draws nothing for it).
+    has_point = mine.get("lat") is not None and mine.get("lon") is not None
     return {
         "type": "Feature",
-        "geometry": {"type": "Point", "coordinates": [mine["lon"], mine["lat"]]},
+        "geometry": (
+            {"type": "Point", "coordinates": [mine["lon"], mine["lat"]]} if has_point else None
+        ),
         "properties": {
             "name": mine["name"],
             "site_key": site_key,
