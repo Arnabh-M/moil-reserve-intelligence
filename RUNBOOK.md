@@ -17,8 +17,8 @@ docker compose ps             # wait until postgres and neo4j show (healthy); ap
 ```
 
 ```powershell
-# Only if the demo DB is empty/dirty (after tests, or first run). ~57 s (measured 2026-09-24; 13 steps; the last one clears leftover test risk events)
-# (includes seeding blast_events and the equipment_status_log backfill and a cleanup of leftover test risk events; no separate step)
+# Only if the demo DB is empty/dirty (after tests, or first run). ~57 s (measured 2026-09-24 with 13 steps; now 16, not re-timed; the last one clears leftover test risk events)
+# (includes seeding blast_events, the equipment_status_log backfill, the IBM real-data layer and a cleanup of leftover test risk events; no separate step)
 venv\Scripts\python -m scripts.rebuild_demo_db
 ```
 
@@ -106,6 +106,34 @@ cd oresight-backend; venv\Scripts\python -m pytest -q        # full suite (~85 s
 cd oresight-backend; venv\Scripts\python -m scripts.simulator_sweep --old-rev 1084074   # every-day direction check of the Simulator, new vs old model (~4 min)
 cd oresight-frontend; pnpm typecheck; pnpm build             # tsc + vite build (~40 s)
 ```
+
+## IBM real-data layer (data/ibm/)
+
+Real MOIL mine data transcribed from Indian Bureau of Mines (IBM) MCDR inspection reports; read `data/ibm/README.md`
+for every file, column and caveat. It sits alongside the synthetic demo data and never overwrites it. `rebuild_demo_db`
+runs all three steps; to (re)load just this layer:
+
+```powershell
+cd oresight-backend
+venv\Scripts\python -m alembic upgrade head          # creates mines + 6 mine_*/inspection tables (revision 349cd8c65d1c)
+venv\Scripts\python -m scripts.load_ibm_data          # CSV -> Postgres; blanks stay NULL; idempotent upsert; prints row counts
+venv\Scripts\python -m scripts.sync_ibm_graph         # -> Neo4j (:Mine)-[:PART_OF]->(:MineSite), (:InspectionFinding)-[:FLAGS]->(:Mine)
+venv\Scripts\python -m scripts.seed_ibm_site_notes    # one "[IBM <date>] ..." site note per finding (16; Tirodi/Sitapatore skipped)
+curl.exe http://localhost:8000/ibm/mines              # 10 mines; /ibm/mines/chikla; /ibm/sites/1/summary
+```
+
+- Frontend: the "IBM real data" page (`/ibm`, sidebar under Command) with the "Real data · IBM MCDR" badge.
+- `HAS_RESERVE` edges are only drawn to an OreZone that names the mine (`mine_id` property). The seeded OreZones are
+  per-site synthetic zones, so today every reserve row is skipped and logged; this is deliberate (no guessed links).
+- `/ibm/sites/{id}/summary` sums a fiscal year only when every mine of the site has a full-year row. With the current
+  reports that is Balaghat 2018-19..2022-23 only; Nagpur and Bhandara mines' report years do not overlap.
+- Calibration (opt-in, never run by rebuild): `python -m scripts.calibrate_targets_from_ibm` (repo root) prints each site's
+  latest real annual actual / 365 next to `target_output` in data/moil_sites.json; `--apply` rewrites the targets. It does not
+  regenerate synthetic data or retrain anything.
+- **Production (Render + Supabase + Aura):** the API does not run migrations on deploy. Before (or right after) deploying a
+  build that includes the `/ibm` router, run `alembic upgrade head`, `scripts.load_ibm_data`, `scripts.sync_ibm_graph` and
+  `scripts.seed_ibm_site_notes` with `.env` pointed at production. Until then `/ibm/*` answers 500 (tables missing); no
+  other endpoint is affected.
 
 ## Keeping production alive and current (Render API + Supabase + Aura)
 
