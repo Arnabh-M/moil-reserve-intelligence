@@ -3,6 +3,16 @@
 from app.models.blast_event import BlastDelayReason, BlastEvent, BlastStatus
 from app.models.equipment import Equipment, EquipmentStatus
 from app.models.equipment_status_log import EquipmentStatusLog
+from app.models.ibm import (
+    IBM_PROVENANCE,
+    InspectionFinding,
+    Mine,
+    MineAnnualProduction,
+    MineEquipmentRoster,
+    MineGradeProduction,
+    MineOperations,
+    MineReserve,
+)
 from app.models.production_record import ProductionRecord
 from app.models.production_record_audit import ProductionRecordAudit
 from app.models.reserve_zone import ReserveZone
@@ -19,6 +29,14 @@ __all__ = [
     "Equipment",
     "EquipmentStatus",
     "EquipmentStatusLog",
+    "IBM_PROVENANCE",
+    "InspectionFinding",
+    "Mine",
+    "MineAnnualProduction",
+    "MineEquipmentRoster",
+    "MineGradeProduction",
+    "MineOperations",
+    "MineReserve",
     "ProductionRecord",
     "ProductionRecordAudit",
     "ReserveZone",
