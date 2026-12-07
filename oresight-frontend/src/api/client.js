@@ -104,8 +104,19 @@ function pickPrimaryRisk(risks, demoScenarios, siteId) {
   return [...risks].sort((a, b) => (SEVERITY_RANK[b.severity] || 0) - (SEVERITY_RANK[a.severity] || 0) || (b.score || 0) - (a.score || 0))[0];
 }
 
+// IBM real-data layer (/ibm/*). There is deliberately no mock for it: these
+// are real figures from IBM MCDR inspection reports, and inventing offline
+// stand-ins would defeat the point. In mock mode the view says so instead.
+const ibmMockUnavailable = () => Promise.reject(Object.assign(
+  new Error('IBM real data comes from the live API only; mock mode (VITE_USE_MOCK=true) has no copy of it.'),
+  { error_code: 'MOCK_UNAVAILABLE' },
+));
+
 export const api = {
   isMock: useMock,
+  async getIbmMines(siteId) { return useMock ? ibmMockUnavailable() : request(`/ibm/mines${query({ site_id: siteId === undefined ? undefined : Number(siteId) })}`); },
+  async getIbmMine(mineId) { return useMock ? ibmMockUnavailable() : request(`/ibm/mines/${encodeURIComponent(mineId)}`); },
+  async getIbmSiteSummary(siteId) { return useMock ? ibmMockUnavailable() : request(`/ibm/sites/${Number(siteId)}/summary`); },
   async getKpiSummary() { return useMock ? delay(mockData.kpi) : request('/kpi/summary'); },
   async getSites() { return useMock ? delay(mockData.sites) : request('/sites'); },
   async getSite(id) { return useMock ? delay(findSite(id)) : request(`/sites/${Number(id)}`); },

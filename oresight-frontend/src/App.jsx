@@ -25,9 +25,10 @@ const ProductionTab = lazy(() => import('./components/field-intake/ProductionTab
 const GeologyTab = lazy(() => import('./components/field-intake/GeologyTab'));
 const BlastLogTab = lazy(() => import('./components/field-intake/BlastLogTab'));
 const ManganexLandingPage = lazy(() => import('./pages/landing/ManganexLandingPage'));
+const IbmRealDataPage = lazy(() => import('./pages/IbmRealDataPage'));
 
 const navGroups = [
-  { label: 'Command', links: [{ to: '/', label: 'Dashboard', icon: Home }, { to: '/map', label: 'Reserve map', icon: MapIcon }, { to: '/reports', label: 'Reports & insights', icon: BarChart3 }] },
+  { label: 'Command', links: [{ to: '/', label: 'Dashboard', icon: Home }, { to: '/map', label: 'Reserve map', icon: MapIcon }, { to: '/reports', label: 'Reports & insights', icon: BarChart3 }, { to: '/ibm', label: 'IBM real data', icon: Database }] },
   { label: 'Planning', links: [{ to: '/simulator', label: 'Scenario simulator', icon: GitBranch }, { to: '/field-intake', label: 'Field intake', icon: ClipboardList }] },
   { label: 'System', links: [{ to: '/settings', label: 'Settings', icon: SettingsIcon }] },
 ];
@@ -1447,7 +1448,7 @@ function NotFound() { return <main className="page" style={{ minHeight: '100dvh'
 // The sidebar/nav (Shell) stays outside the boundary so a crash in one
 // routed page doesn't blank the whole app -- only the boundary's own
 // subtree (the Routes below) gets replaced by the fallback UI.
-function RoutedShell() { const location = useLocation(); return <Shell><ErrorBoundary resetKey={location.pathname}><Routes><Route path="/" element={<Dashboard />} /><Route path="/site/:id" element={<SitePage />} /><Route path="/map" element={<MapPage />} /><Route path="/reports" element={<ReportsPage />} /><Route path="/simulator" element={<SimulatorPage />} /><Route path="/field-intake" element={<FieldIntakePage />} /><Route path="/settings" element={<SettingsPage />} /><Route path="/timeline" element={<Navigate to="/reports" replace />} /><Route path="/recommendations" element={<Navigate to="/reports" replace />} /><Route path="/data-input" element={<Navigate to="/field-intake" replace />} /><Route path="*" element={<NotFound />} /></Routes></ErrorBoundary></Shell>; }
+function RoutedShell() { const location = useLocation(); return <Shell><ErrorBoundary resetKey={location.pathname}><Routes><Route path="/" element={<Dashboard />} /><Route path="/site/:id" element={<SitePage />} /><Route path="/map" element={<MapPage />} /><Route path="/reports" element={<ReportsPage />} /><Route path="/ibm" element={<Suspense fallback={<main className="page"><LoadingCard lines={6} /></main>}><IbmRealDataPage /></Suspense>} /><Route path="/simulator" element={<SimulatorPage />} /><Route path="/field-intake" element={<FieldIntakePage />} /><Route path="/settings" element={<SettingsPage />} /><Route path="/timeline" element={<Navigate to="/reports" replace />} /><Route path="/recommendations" element={<Navigate to="/reports" replace />} /><Route path="/data-input" element={<Navigate to="/field-intake" replace />} /><Route path="*" element={<NotFound />} /></Routes></ErrorBoundary></Shell>; }
 
 function App() {
   return (
